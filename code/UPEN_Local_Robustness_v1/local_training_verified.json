@@ -1,0 +1,212 @@
+{
+  "sha256": "38d1e85ff23bb12dddb47f8be1f8b67d25b1902182b9fe365525f0dbb33fc3ea",
+  "event_checks": 5275,
+  "absolute_vs_matched_event_set_difference": 0,
+  "checkpoint_hashes_recorded": {
+    "aug_only_032.pt": "1790bc569f103e6552efca9504f57d649d85f9f935330549b7638a21acd84283",
+    "aug_only_064.pt": "d3bceebdef7e32dc287b0782b600a711b6e789be89eac445971392c4dafa9538",
+    "absolute_path_032.pt": "09d4773dce7e682034361c40dceb7e3c31929cc8930c2a9b4a66b1b15379ff10",
+    "absolute_path_064.pt": "88a93e75b0b3c3c5ffa462bd06457a1b902247346024da79b91195986c47c5db",
+    "paired_path_032.pt": "7d78007d342b0095c5de5ba0855ffebb183aa2a39a1974dedcff611b4c3ad24a",
+    "paired_path_064.pt": "757c9ae189ecb97f9b3116ad793a2b7c7b127198732eaa213636dffd7bb8873e"
+  },
+  "weights_not_in_review_blob": true,
+  "gate": {
+    "compared": "frozen_rgb",
+    "gain": -2,
+    "eyes_won": 0,
+    "new_joins": 0,
+    "dice_delta": {
+      "clear": -0.004238920104668975,
+      "target0.70": -0.004434820726419653
+    },
+    "passed": false
+  },
+  "summary": {
+    "frozen_raw": {
+      "clear": {
+        "dice": 0.8142117961079549,
+        "precision": 0.8439297791697772,
+        "recall": 0.7931539073798668,
+        "positive": 66,
+        "negative": 1
+      },
+      "target0.35": {
+        "dice": 0.8134225462802344,
+        "precision": 0.8440094204099571,
+        "recall": 0.7916192245032678,
+        "positive": 62,
+        "negative": 1
+      },
+      "placebo0.35": {
+        "dice": 0.8140975063429007,
+        "precision": 0.844085772434841,
+        "recall": 0.7927868909454978,
+        "positive": 66,
+        "negative": 1
+      },
+      "target0.70": {
+        "dice": 0.8118996951855748,
+        "precision": 0.8442319240937208,
+        "recall": 0.7887138873571985,
+        "positive": 57,
+        "negative": 1
+      },
+      "placebo0.70": {
+        "dice": 0.8140797109530945,
+        "precision": 0.8442913997481988,
+        "recall": 0.7925580386724274,
+        "positive": 66,
+        "negative": 1
+      }
+    },
+    "frozen_rgb": {
+      "clear": {
+        "dice": 0.8143623882762796,
+        "precision": 0.7887206441901338,
+        "recall": 0.8453220980165784,
+        "positive": 67,
+        "negative": 1
+      },
+      "target0.35": {
+        "dice": 0.8139743127754664,
+        "precision": 0.7889607988443161,
+        "recall": 0.8442481843326087,
+        "positive": 65,
+        "negative": 1
+      },
+      "placebo0.35": {
+        "dice": 0.814450179219809,
+        "precision": 0.7890021781642436,
+        "recall": 0.8451801909480317,
+        "positive": 67,
+        "negative": 1
+      },
+      "target0.70": {
+        "dice": 0.8127275057877633,
+        "precision": 0.7887819910236402,
+        "recall": 0.8418773698957216,
+        "positive": 62,
+        "negative": 1
+      },
+      "placebo0.70": {
+        "dice": 0.8144720043598832,
+        "precision": 0.7892349508125029,
+        "recall": 0.844967990789466,
+        "positive": 67,
+        "negative": 1
+      }
+    },
+    "aug_only": {
+      "clear": {
+        "dice": 0.8113773969561202,
+        "precision": 0.8553082209291644,
+        "recall": 0.778917602061179,
+        "positive": 66,
+        "negative": 1
+      },
+      "target0.35": {
+        "dice": 0.8106569378801168,
+        "precision": 0.8554012878130784,
+        "recall": 0.7775152119522616,
+        "positive": 64,
+        "negative": 1
+      },
+      "placebo0.35": {
+        "dice": 0.811344103091548,
+        "precision": 0.8555147863039234,
+        "recall": 0.7786651282836095,
+        "positive": 66,
+        "negative": 1
+      },
+      "target0.70": {
+        "dice": 0.808948701606303,
+        "precision": 0.8551593227582894,
+        "recall": 0.7747562287406284,
+        "positive": 56,
+        "negative": 1
+      },
+      "placebo0.70": {
+        "dice": 0.8113017528802522,
+        "precision": 0.8558254921054551,
+        "recall": 0.778317374105761,
+        "positive": 66,
+        "negative": 1
+      }
+    },
+    "absolute_path": {
+      "clear": {
+        "dice": 0.8101234681716106,
+        "precision": 0.829177899621976,
+        "recall": 0.7985123908383179,
+        "positive": 67,
+        "negative": 1
+      },
+      "target0.35": {
+        "dice": 0.8096012357523337,
+        "precision": 0.8291368890742237,
+        "recall": 0.7975471150377574,
+        "positive": 67,
+        "negative": 1
+      },
+      "placebo0.35": {
+        "dice": 0.8101340716730021,
+        "precision": 0.8293788440929231,
+        "recall": 0.7983296514179377,
+        "positive": 67,
+        "negative": 1
+      },
+      "target0.70": {
+        "dice": 0.8082926850613437,
+        "precision": 0.8291359280408149,
+        "recall": 0.7951706862008925,
+        "positive": 60,
+        "negative": 1
+      },
+      "placebo0.70": {
+        "dice": 0.8101491239866649,
+        "precision": 0.8296957633522724,
+        "recall": 0.798068670381749,
+        "positive": 67,
+        "negative": 1
+      }
+    },
+    "paired_path": {
+      "clear": {
+        "dice": 0.8101234681716106,
+        "precision": 0.829177899621976,
+        "recall": 0.7985123908383179,
+        "positive": 67,
+        "negative": 1
+      },
+      "target0.35": {
+        "dice": 0.8096012357523337,
+        "precision": 0.8291368890742237,
+        "recall": 0.7975471150377574,
+        "positive": 67,
+        "negative": 1
+      },
+      "placebo0.35": {
+        "dice": 0.8101340716730021,
+        "precision": 0.8293788440929231,
+        "recall": 0.7983296514179377,
+        "positive": 67,
+        "negative": 1
+      },
+      "target0.70": {
+        "dice": 0.8082926850613437,
+        "precision": 0.8291359280408149,
+        "recall": 0.7951706862008925,
+        "positive": 60,
+        "negative": 1
+      },
+      "placebo0.70": {
+        "dice": 0.8101491239866649,
+        "precision": 0.8296957633522724,
+        "recall": 0.798068670381749,
+        "positive": 67,
+        "negative": 1
+      }
+    }
+  }
+}

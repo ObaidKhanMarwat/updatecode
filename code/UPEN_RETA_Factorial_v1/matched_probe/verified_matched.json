@@ -1,0 +1,130 @@
+{
+  "verified": true,
+  "sha256": "b1edf2c880ec420ed35149d3acae5349618a165d8e701afc99b0e01389e19422",
+  "summary": {
+    "native": {
+      "pairs": 398,
+      "negative_already_at_050": 9,
+      "both_disconnected_at_050": 389,
+      "positive_higher": 265,
+      "negative_higher": 73,
+      "tied": 51,
+      "median_support_margin": 0.004150390625,
+      "table": [
+        {
+          "threshold": 0.5,
+          "positive_connected": 0,
+          "negative_connected": 0
+        },
+        {
+          "threshold": 0.45,
+          "positive_connected": 9,
+          "negative_connected": 2
+        },
+        {
+          "threshold": 0.4,
+          "positive_connected": 18,
+          "negative_connected": 4
+        },
+        {
+          "threshold": 0.3,
+          "positive_connected": 28,
+          "negative_connected": 5
+        },
+        {
+          "threshold": 0.2,
+          "positive_connected": 42,
+          "negative_connected": 9
+        },
+        {
+          "threshold": 0.1,
+          "positive_connected": 73,
+          "negative_connected": 14
+        }
+      ]
+    },
+    "resized": {
+      "pairs": 398,
+      "negative_already_at_050": 55,
+      "both_disconnected_at_050": 343,
+      "positive_higher": 153,
+      "negative_higher": 159,
+      "tied": 31,
+      "median_support_margin": -0.000244140625,
+      "table": [
+        {
+          "threshold": 0.5,
+          "positive_connected": 0,
+          "negative_connected": 0
+        },
+        {
+          "threshold": 0.45,
+          "positive_connected": 9,
+          "negative_connected": 4
+        },
+        {
+          "threshold": 0.4,
+          "positive_connected": 13,
+          "negative_connected": 9
+        },
+        {
+          "threshold": 0.3,
+          "positive_connected": 26,
+          "negative_connected": 20
+        },
+        {
+          "threshold": 0.2,
+          "positive_connected": 38,
+          "negative_connected": 30
+        },
+        {
+          "threshold": 0.1,
+          "positive_connected": 65,
+          "negative_connected": 48
+        }
+      ]
+    },
+    "either": {
+      "pairs": 398,
+      "negative_already_at_050": 56,
+      "both_disconnected_at_050": 342,
+      "positive_higher": 203,
+      "negative_higher": 122,
+      "tied": 17,
+      "median_support_margin": 0.0037841796875,
+      "table": [
+        {
+          "threshold": 0.5,
+          "positive_connected": 0,
+          "negative_connected": 0
+        },
+        {
+          "threshold": 0.45,
+          "positive_connected": 15,
+          "negative_connected": 4
+        },
+        {
+          "threshold": 0.4,
+          "positive_connected": 24,
+          "negative_connected": 9
+        },
+        {
+          "threshold": 0.3,
+          "positive_connected": 41,
+          "negative_connected": 20
+        },
+        {
+          "threshold": 0.2,
+          "positive_connected": 61,
+          "negative_connected": 31
+        },
+        {
+          "threshold": 0.1,
+          "positive_connected": 99,
+          "negative_connected": 49
+        }
+      ]
+    }
+  },
+  "scope": "reference-assisted development analysis, no independent test or novel method"
+}

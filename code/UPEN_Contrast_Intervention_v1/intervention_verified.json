@@ -1,0 +1,33 @@
+{
+  "archive_sha256": "227ab35141a5d8f5a1c063727e5d31fac400e2f800c9a432712e774c6ee1a894",
+  "upen": {
+    "0.35": [
+      1,
+      0,
+      1,
+      2
+    ],
+    "0.70": [
+      1,
+      5,
+      1,
+      2
+    ]
+  },
+  "little_wnet": {
+    "0.35": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "0.70": [
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  "paths": 70,
+  "note": "No training or independent test data. Every edit pair has same changed-pixel count. Effect is synthetic at source-development, need real dataset verification."
+}

@@ -1,0 +1,7017 @@
+{
+  "scope": "exploratory RETA development, no new inference or fitting, reference-assisted",
+  "baseline_result_sha256": "d685a51ac4e21617f891eba1c214f80a23c112fc29538e22957b40aa2bb9eb76",
+  "wnet_log_sha256": "1495df065d2045b6a0763d1d9d1e80b5b437b30a29eb34dc6c7d9b0996ce6219",
+  "paths": 857,
+  "only_upen_two_views_missed": 398,
+  "wnet_rescued": 55,
+  "eyes_with_wnet_recovery": 12,
+  "width_diff_px": {
+    "mean": -0.32713715277706473,
+    "descriptive_ci": [
+      -0.6101942058613592,
+      -0.083059470432521
+    ],
+    "eyes_negative": 5
+  },
+  "width_matched_lower_contrast_diff_byte": {
+    "mean": -1.9245321555929324,
+    "descriptive_ci": [
+      -2.357972572986151,
+      -1.5510271633590167
+    ],
+    "eyes_negative": 12
+  },
+  "per_eye": [
+    {
+      "eye": "IDRiD_01",
+      "n": 74,
+      "miss": 45,
+      "wnet_rescued": 10,
+      "width_miss": 4.0,
+      "width_seen": 4.0,
+      "width_difference": 0.0,
+      "matched_weight": 20,
+      "contrast_difference": -1.5288530939348164
+    },
+    {
+      "eye": "IDRiD_12",
+      "n": 71,
+      "miss": 29,
+      "wnet_rescued": 4,
+      "width_miss": 4.0,
+      "width_seen": 4.0,
+      "width_difference": 0.0,
+      "matched_weight": 20,
+      "contrast_difference": -2.69388763800951
+    },
+    {
+      "eye": "IDRiD_15",
+      "n": 38,
+      "miss": 28,
+      "wnet_rescued": 2,
+      "width_miss": 4.0,
+      "width_seen": 4.118033988749895,
+      "width_difference": -0.1180339887498949,
+      "matched_weight": 10,
+      "contrast_difference": -1.7359774076165349
+    },
+    {
+      "eye": "IDRiD_19",
+      "n": 73,
+      "miss": 35,
+      "wnet_rescued": 2,
+      "width_miss": 4.0,
+      "width_seen": 4.0,
+      "width_difference": 0.0,
+      "matched_weight": 21,
+      "contrast_difference": -3.6629559957217404
+    },
+    {
+      "eye": "IDRiD_22",
+      "n": 77,
+      "miss": 33,
+      "wnet_rescued": 8,
+      "width_miss": 4.0,
+      "width_seen": 4.0,
+      "width_difference": 0.0,
+      "matched_weight": 28,
+      "contrast_difference": -2.162678690940122
+    },
+    {
+      "eye": "IDRiD_23",
+      "n": 86,
+      "miss": 45,
+      "wnet_rescued": 12,
+      "width_miss": 4.0,
+      "width_seen": 4.0,
+      "width_difference": 0.0,
+      "matched_weight": 31,
+      "contrast_difference": -1.4650056808526468
+    },
+    {
+      "eye": "IDRiD_29",
+      "n": 83,
+      "miss": 22,
+      "wnet_rescued": 1,
+      "width_miss": 2.8284271247461903,
+      "width_seen": 4.0,
+      "width_difference": -1.1715728752538097,
+      "matched_weight": 11,
+      "contrast_difference": -2.6044670917998456
+    },
+    {
+      "eye": "IDRiD_35",
+      "n": 42,
+      "miss": 27,
+      "wnet_rescued": 1,
+      "width_miss": 4.0,
+      "width_seen": 4.0,
+      "width_difference": 0.0,
+      "matched_weight": 11,
+      "contrast_difference": -1.323970674709058
+    },
+    {
+      "eye": "IDRiD_41",
+      "n": 75,
+      "miss": 25,
+      "wnet_rescued": 5,
+      "width_miss": 2.8284271247461903,
+      "width_seen": 4.0,
+      "width_difference": -1.1715728752538097,
+      "matched_weight": 14,
+      "contrast_difference": -0.8799622649719666
+    },
+    {
+      "eye": "IDRiD_43",
+      "n": 80,
+      "miss": 49,
+      "wnet_rescued": 2,
+      "width_miss": 4.0,
+      "width_seen": 4.0,
+      "width_difference": 0.0,
+      "matched_weight": 27,
+      "contrast_difference": -1.5866435967899146
+    },
+    {
+      "eye": "IDRiD_44",
+      "n": 84,
+      "miss": 36,
+      "wnet_rescued": 3,
+      "width_miss": 3.414213562373095,
+      "width_seen": 4.0,
+      "width_difference": -0.5857864376269051,
+      "matched_weight": 26,
+      "contrast_difference": -1.7574707135958565
+    },
+    {
+      "eye": "IDRiD_52",
+      "n": 74,
+      "miss": 24,
+      "wnet_rescued": 5,
+      "width_miss": 3.121320343559643,
+      "width_seen": 4.0,
+      "width_difference": -0.8786796564403572,
+      "matched_weight": 19,
+      "contrast_difference": -1.6925130181731753
+    }
+  ],
+  "cases": [
+    {
+      "eye": "IDRiD_01",
+      "j": 0,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.3382907548842482
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 1,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.9815149990393408
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 2,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.6103704116893418
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 3,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.023002293193933
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 4,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 0.9958148971916003
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 5,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.7257008371494216
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 6,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 2.389971969937818
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 7,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 2.0,
+      "contrast": 2.1833061793698185
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 8,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.6213017947385104
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 9,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.019470597622533
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 10,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.6777374090872037
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 11,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.23606797749979,
+      "contrast": 4.4524219567004835
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 12,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.1046333795082504
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 13,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.2781115674617176
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 14,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.0569512207895038
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 15,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.687280749126586
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 16,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.1708196691437678
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 17,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.625391808279922
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 18,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.2876505685939215
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 19,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.6542667244610243
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 20,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.989383670143837
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 21,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": -0.34566925444294583
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 22,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.0677293813213211
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 23,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.0732888637377016
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 24,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.4151385998594534
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 25,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.3570033543996445
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 26,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.061753034090824
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 27,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.8982009140174405
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 28,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.49300220692014207
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 29,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 2.803802373717648
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 30,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.7718647240070631
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 31,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.49911115301712883
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 32,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.4100781282764459
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 33,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.3121000489923311
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 34,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.1605500925883945
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 35,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 2.414213562373095,
+      "contrast": 1.2924158823188776
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 36,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.7660471532716784
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 37,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.02635913028935
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 38,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.9430950400677656
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 39,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.3464995507700372
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 40,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.057581987556791
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 41,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": -0.09431045896302592
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 42,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 2.2366508045578435
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 43,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": -0.7328063707509962
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 44,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.3060499914232082
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 45,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.8295497065981081
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 46,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.3703121503476545
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 47,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.2518528388932957
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 48,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 2.099518901037939
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 49,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.6739110102579886
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 50,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.0494568711015297
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 51,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 0.7666609238956426
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 52,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.9295373219812824
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 53,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -1.9460924065555432
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 54,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.3820008803282988
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 55,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.1387935972112473
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 56,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.5919964651950558
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 57,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.8353533585086836
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 58,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.017571781522456
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 59,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.8604597616866627
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 60,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": -2.056779124082478
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 61,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 3.5163101474299054
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 62,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.948659291895499
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 63,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.596955725684463
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 64,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.5298033674703841
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 65,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.5420797831669741
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 66,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.587625575155819
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 67,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.980987063868536
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 68,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.172199560665529
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 69,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.666649529461406
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 70,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.830441751614945
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 71,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.23606797749979,
+      "contrast": 0.8973275704471781
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 72,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.7899636273705752
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 73,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.9140873833666312
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 0,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.5063470737263938
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 1,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.011421757430675
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 2,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.2807226914421115
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 3,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.232247482266594
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 4,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.9488362096171521
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 5,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.046176149316455
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 6,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": -0.5497071345345041
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 7,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.1809099175780116
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 8,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.6222906762926073
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 9,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.145627437771008
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 10,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.5998012001205595
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 11,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.282455819426655
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 12,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.7100774357961823
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 13,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 1.2377572462584645
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 14,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.040176118711818
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 15,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 10.951361573246448
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 16,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.6441829593634747
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 17,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.2480985004073357
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 18,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 11.014285479096632
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 19,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.922341054737206
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 20,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.114430356463547
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 21,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 11.741309010636929
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 22,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.7368121321918784
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 23,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.342588304230155
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 24,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.459606764029672
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 25,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.1140627763000737
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 26,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.778641255941743
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 27,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.881499120543598
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 28,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.7398735155832625
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 29,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.7713069925018097
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 30,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.529308891270897
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 31,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.6668459191951968
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 32,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.9558463640895631
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 33,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.23606797749979,
+      "contrast": 8.477931370466443
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 34,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.003768854474828
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 35,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.749710168711804
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 36,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.8599777700584887
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 37,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.9270071755274536
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 38,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 1.140799712385455
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 39,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.667180238137149
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 40,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.785970679779819
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 41,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 23.456794640040222
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 42,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.4927727742600325
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 43,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 2.1657565116150757
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 44,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 4.425678879454281
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 45,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 0.5638909303942636
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 46,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.389844512366828
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 47,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.5909451296052879
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 48,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.264379005393762
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 49,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.9140239660672584
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 50,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.4598371166561517
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 51,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.025193014274251
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 52,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.562224218479059
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 53,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.1249293424591933
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 54,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.341518380311253
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 55,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.190932682103927
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 56,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.4501469891355363
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 57,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.902448379572512
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 58,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 3.414213562373095,
+      "contrast": 4.082455224936446
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 59,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.387516932016844
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 60,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.241443972720033
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 61,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.327832254152021
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 62,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.413143558544178
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 63,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.13533848063911
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 64,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.941215454152648
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 65,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.994509405240699
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 66,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.460365377463045
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 67,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.5298168953103293
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 68,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.046779695985215
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 69,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.7127788927702756
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 70,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.2534949261114594
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 0,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.376215672832938
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 1,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.16964634810678447
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 2,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.9843173470030102
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 3,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 0.5882281387554826
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 4,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.04598937175411422
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 5,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.307595876190923
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 6,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 0.8263680363459187
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 7,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.23606797749979,
+      "contrast": 0.3458963006065616
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 8,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.000327928029364
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 9,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.23606797749979,
+      "contrast": 0.09797294434514114
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 10,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.7206055035880077
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 11,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.8483178389613677
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 12,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 0.5562171599257191
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 13,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.03857325278437429
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 14,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.7252370014489031
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 15,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.45245578598819947
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 16,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.7529608496919131
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 17,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.7277059288085006
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 18,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.23606797749979,
+      "contrast": 2.241642024933906
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 19,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.6418098915757984
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 20,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.8633029356418582
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 21,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 2.299886260906902
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 22,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.34344033169520216
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 23,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.4813336641374377
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 24,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.0709965823639322
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 25,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.5162609424673832
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 26,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 0.4299740892115125
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 27,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 0.7649421194777482
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 28,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -1.0322819214611343
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 29,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 0.9459488886626026
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 30,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 0.6723670338153482
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 31,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.5711729989419752
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 32,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.5683553269129078
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 33,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.321199759443928
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 34,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -1.3078874665699658
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 35,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.3119486545971952
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 36,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.23784289158923144
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 37,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.464764514732785
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 0,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.054681755854347
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 1,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.7449478794003745
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 2,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.433710640649725
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 3,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.142778345766331
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 4,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.059157372197156
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 5,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 4.4576929174927145
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 6,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.688598387589856
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 7,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.3550654653876073
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 8,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.8630853801829232
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 9,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.3932175251275183
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 10,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.6699790976852711
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 11,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.7467323174285525
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 12,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 9.498189903869164
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 13,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.0581294479922825
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 14,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.6151594026754061
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 15,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.869173785884538
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 16,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 3.9154478393939094
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 17,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.7387595444837309
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 18,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.850944115468625
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 19,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 9.54322647605401
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 20,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.852951468032142
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 21,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.3651144039197725
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 22,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.9748205186656733
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 23,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 6.766781812045796
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 24,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.794355829214762
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 25,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.5865073873397009
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 26,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 1.4047484296441723
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 27,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.066274433532794
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 28,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.10034131341423
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 29,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.6639730675988176
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 30,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.6709567513811017
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 31,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.747794099160345
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 32,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.5953676506549854
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 33,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": -0.21929558829710416
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 34,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": -0.17728676734885696
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 35,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.096383956192419
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 36,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.6746198182614087
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 37,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.4999162303143905
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 38,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.248521836623681
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 39,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.0227385821075856
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 40,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.7685419513977614
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 41,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 8.61567247925353
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 42,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.5923718800062865
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 43,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.17552101051532887
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 44,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.423181891108769
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 45,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": -1.476358031923013
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 46,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.251219116069343
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 47,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 8.545290478527022
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 48,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.042166421437855
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 49,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 1.3934353425631834
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 50,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.9548616472036393
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 51,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.560909246959987
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 52,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 7.536394622978008
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 53,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 8.019304172449925
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 54,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.9438766200012942
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 55,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.210525840920305
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 56,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.414213562373095,
+      "contrast": 0.3997927850306091
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 57,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.360183984297212
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 58,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 6.458672717570085
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 59,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.633474565752646
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 60,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.414213562373095,
+      "contrast": 0.9776819635099621
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 61,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.038535802212273
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 62,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.47001429266891
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 63,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.2028353271383665
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 64,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 2.688421579224112
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 65,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.0769250299256932
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 66,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.6130556742738058
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 67,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.374802461422867
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 68,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.186702021865983
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 69,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 1.2917393097337566
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 70,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.2699409911912696
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 71,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.414213562373095,
+      "contrast": -0.538505854144077
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 72,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.0167533425174327
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 0,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.6259147532610783
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 1,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.153279886893284
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 2,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.4544307045871818
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 3,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 4.676187570043012
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 4,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.956997796340911
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 5,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.7701302517485829
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 6,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 1.3960666306395169
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 7,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.34060387139494
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 8,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 2.151144618324931
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 9,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.974977271630824
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 10,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.4622923252550812
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 11,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.415764420344509
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 12,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.513015068923721
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 13,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.3657933909890367
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 14,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.40825112810026454
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 15,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.733108475271379
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 16,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.611074033523124
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 17,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.614266132507037
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 18,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.873277290485756
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 19,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.6186336414002795
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 20,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": -0.04985427926728292
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 21,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.0658822453867
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 22,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.013506486916988
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 23,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.7841267679241177
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 24,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.971809890641996
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 25,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 3.188901503197549
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 26,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.357874838601052
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 27,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 8.619513042284094
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 28,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.634901173402806
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 29,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.217839988066089
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 30,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.362684681812002
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 31,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.6705806575978848
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 32,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 4.237868262429799
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 33,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.720307352719136
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 34,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.792958384809399
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 35,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 4.640242337937011
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 36,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.4607069411676896
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 37,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 4.766091623005586
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 38,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 2.6868387346034215
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 39,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 2.2961162514455253
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 40,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.0207075396808207
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 41,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 3.9847276484328376
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 42,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.16233308064120244
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 43,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 4.312401504477506
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 44,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.8770754334400124
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 45,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.184080217597625
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 46,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.6374858946615767
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 47,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.1206564843355373
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 48,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 4.7847067574402296
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 49,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.1292811768135564
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 50,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.086057893010917
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 51,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.75514855649487
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 52,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 6.38592111141589
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 53,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 3.966533284910877
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 54,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.2539548482684957
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 55,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 10.306021463282933
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 56,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.7985304425575315
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 57,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.1883757425997743
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 58,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.618336448757134
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 59,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.338032947153831
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 60,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 0.8655724416979318
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 61,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.414213562373095,
+      "contrast": -3.381566262955321
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 62,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.284208852434478
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 63,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.874512589128848
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 64,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.082407745475038
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 65,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.836219526996484
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 66,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.884049104642315
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 67,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.3660891646532605
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 68,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 3.454766363703527
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 69,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.578391468633747
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 70,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.4080501491661828
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 71,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.3029874107265265
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 72,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.5567164549174386
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 73,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.697712135771912
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 74,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.387942785646022
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 75,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.0430241577974826
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 76,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.956519773742233
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 0,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.0063081125076039
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 1,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.867081823146595
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 2,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 0.6951349254102475
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 3,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.8659080076460661
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 4,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 0.9009716729645518
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 5,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.80785855551607
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 6,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.9913138506833477
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 7,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.0660245630656746
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 8,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.2005930312172524
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 9,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.5510931815336235
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 10,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.3477732321307272
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 11,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 3.414213562373095,
+      "contrast": 0.5520730980969724
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 12,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.1553334001841655
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 13,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.520332054715908
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 14,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": -0.929484703224098
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 15,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.17373709021547157
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 16,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.741397651950738
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 17,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.334058862709778
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 18,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.6294443705634336
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 19,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.121418903128742
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 20,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.791707809006599
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 21,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.7597320836696184
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 22,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.465567845550371
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 23,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.7134887742677662
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 24,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.1661934005001235
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 25,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 0.5582993278263295
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 26,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.022850397535386
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 27,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.744339257083247
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 28,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.009875427385378
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 29,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.1045984268825
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 30,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 2.4179724117734303
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 31,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.2161964278759427
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 32,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 0.5591864095777801
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 33,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.7552725118390491
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 34,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.983892007517994
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 35,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.797054263035246
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 36,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 1.7799126497157793
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 37,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.255013265461816
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 38,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 2.0,
+      "contrast": 1.5842298470644316
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 39,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.9639558996593571
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 40,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.6490839620423152
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 41,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.6435184507687275
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 42,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.4017271825771154
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 43,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.32854723538545727
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 44,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.6853494118203365
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 45,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.506675894179075
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 46,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 5.760018854170653
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 47,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 3.154530815643424
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 48,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 0.8715635031855413
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 49,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.3340536423812672
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 50,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.732409297247905
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 51,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.050307989076053
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 52,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.275176621276529
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 53,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.319372344459467
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 54,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.670941153758978
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 55,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.0164602693907838
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 56,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 8.004246226516493
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 57,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.5557439328319376
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 58,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.766464519137646
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 59,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 2.0020461704614547
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 60,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.4865464258377052
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 61,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.935358881662701
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 62,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.864140551798748
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 63,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": -0.06437639106385262
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 64,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 0.7317689118997386
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 65,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.7432947419949585
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 66,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.5690287003225656
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 67,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.3408851324051128
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 68,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": -1.756879751730434
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 69,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.556258555641307
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 70,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": -0.02532739217386748
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 71,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.019111804515081
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 72,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.271168426122777
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 73,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.347414967155057
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 74,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.7206632559335304
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 75,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.645586025906571
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 76,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 6.627806670204784
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 77,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.5553172287654213
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 78,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.44919357734746157
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 79,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.225843041975601
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 80,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.5604567169709753
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 81,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.8301946668081008
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 82,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 1.0130542919269736
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 83,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.8473973260256464
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 84,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.3733860376335727
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 85,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 4.594516431103589
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 0,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 3.887871294990081
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 1,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.4594131566268835
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 2,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 5.081962654986366
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 3,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 7.530430011600178
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 4,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.032434132005580096
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 5,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.633828820642961
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 6,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 9.262286231323756
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 7,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.259987115382479
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 8,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 10.11840259902888
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 9,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 2.657707873057017
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 10,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.0517700515573942
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 11,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.2358334427077189
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 12,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 8.404274801111654
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 13,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.2985785102595422
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 14,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.6215598906446225
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 15,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 0.07377880926667757
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 16,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 10.646796148560867
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 17,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.5141122229554185
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 18,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.642276035479881
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 19,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.414213562373095,
+      "contrast": 2.3783879084156503
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 20,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.899062338466404
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 21,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 2.011043284291695
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 22,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.414213562373095,
+      "contrast": 0.2578280046488324
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 23,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.605362295605129
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 24,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.907201895297348
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 25,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 9.030271888488734
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 26,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.878680232256201
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 27,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.830101524704531
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 28,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.23606797749979,
+      "contrast": 4.097025066607735
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 29,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.879291174202525
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 30,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.115441258343029
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 31,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.456812008386585
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 32,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.749126647723619
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 33,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.046232249399985
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 34,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.155635490505965
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 35,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.325662955186278
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 36,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 1.3045893061151688
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 37,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.18353388663613757
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 38,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.939802682627661
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 39,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.56208062128707
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 40,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 14.562748842379868
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 41,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.3952886641615159
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 42,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.2009485080389517
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 43,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.4732752796434063
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 44,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 10.405600667819577
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 45,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 2.4396894976054426
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 46,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.3211577704852395
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 47,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.507880701313567
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 48,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.926521177551791
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 49,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.8370056676991915
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 50,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 2.5965113842861953
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 51,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 7.71663328203244
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 52,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.8586114564710385
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 53,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.0881136325104634
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 54,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.2989922434888754
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 55,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.9375575708116735
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 56,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 9.09218508687302
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 57,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.660141880550192
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 58,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.148667025301659
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 59,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.99519563833077
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 60,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 8.52102480454857
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 61,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.245989068220162
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 62,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 3.2023738196319336
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 63,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 9.180489579749903
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 64,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.954518658754605
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 65,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.219419275944595
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 66,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 3.3853012885162883
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 67,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": -0.07464355009952683
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 68,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.3411544399769646
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 69,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 3.3435728800074926
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 70,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": -0.34176141990587894
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 71,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 8.75557165164222
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 72,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.6741278768640697
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 73,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.132660768796477
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 74,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.9133836229405254
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 75,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.350970658142316
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 76,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.18780947197467412
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 77,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 3.4190248190077597
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 78,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.3774847242021231
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 79,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.6532318087138655
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 80,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.7998749845135897
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 81,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.0891989607052857
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 82,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.1964578951340457
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 0,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.2185709666092599
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 1,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.7324876812295464
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 2,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.407935787271331
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 3,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.2777602749727208
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 4,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.4786644234780191
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 5,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.7307043365810557
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 6,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.1155634278766122
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 7,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.6267286546340376
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 8,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.23606797749979,
+      "contrast": 1.9791304873376525
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 9,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 0.759369702148879
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 10,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.0115530071382395
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 11,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.748416141852541
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 12,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.5122037931169885
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 13,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.2325037024827683
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 14,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 0.8072203414709094
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 15,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.3686260575269298
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 16,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.5552909402695345
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 17,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.23606797749979,
+      "contrast": 3.199081141233396
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 18,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.5551460193868785
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 19,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.2686767017968457
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 20,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 1.6008829538153186
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 21,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.35712245367812656
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 22,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.396463677433616
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 23,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.18931774370677346
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 24,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.508024325125465
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 25,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": -1.6249969093925678
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 26,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.4770569613226705
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 27,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.9594374248514512
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 28,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": -2.0267981823345558
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 29,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -2.781948918522893
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 30,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.6749590162510906
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 31,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.23606797749979,
+      "contrast": -1.6748621882271912
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 32,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -2.8522841123073412
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 33,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.13092599352895462
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 34,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.23606797749979,
+      "contrast": 2.0078751313221535
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 35,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.4632266579949391
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 36,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.1052163741782977
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 37,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.29232778592482234
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 38,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 0.7028227259272963
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 39,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.1522952381642604
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 40,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 0.7199428285141654
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 41,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.6012395335192764
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 0,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.57548010491411
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 1,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.4118239701362256
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 2,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.5126195275985097
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 3,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.602208676397304
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 4,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": -3.2123029225213546
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 5,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.3411448447044734
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 6,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.150156865888203
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 7,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.2112999674203877
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 8,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": -2.59807670171395
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 9,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.298676688761063
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 10,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.1995009714712452
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 11,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.9566046074348336
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 12,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.866682153076383
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 13,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.4257867295322022
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 14,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.5074559534003384
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 15,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.8311182530643855
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 16,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.259986076202342
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 17,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.699978695100629
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 18,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.035760419996979
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 19,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.5071073158955812
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 20,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.895568092067396
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 21,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.6669827558122705
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 22,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.7571315460328094
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 23,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.3198811922652354
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 24,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 6.157660502945763
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 25,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.278623477732449
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 26,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.23606797749979,
+      "contrast": 3.1817447471489793
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 27,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.8002560363462337
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 28,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.930666451911653
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 29,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.2159120792183167
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 30,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.267617263753607
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 31,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.0739460014837867
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 32,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.1120441701111616
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 33,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.900113866034694
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 34,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.579800704470749
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 35,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.568050330266473
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 36,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.5050539294689322
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 37,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.049148113078754
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 38,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.5895372995810426
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 39,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.3606815852206715
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 40,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.480259814462368
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 41,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.15310371106267695
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 42,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.7300857527774767
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 43,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": -0.14786371536748177
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 44,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.8591123454117593
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 45,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.23606797749979,
+      "contrast": 3.015167904997263
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 46,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 3.2366525508074737
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 47,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.3918345504046847
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 48,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.42045201681000677
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 49,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.0700790570758656
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 50,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 2.079966802007494
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 51,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.520325821075687
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 52,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.167555490386064
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 53,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 6.718404022850159
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 54,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.44850707445555216
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 55,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.658597192565484
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 56,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.783507024176796
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 57,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.90802463823416
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 58,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.673961560785358
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 59,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.594613453378944
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 60,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.576143610427909
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 61,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.612030697187162
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 62,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.1290168268585
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 63,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.298186122852716
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 64,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.5765545954633
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 65,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.4782875516556047
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 66,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.9990394207164321
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 67,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.825341082472981
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 68,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.4962816063465247
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 69,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 3.178180774370283
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 70,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.6322565725281208
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 71,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 0.9421807781034843
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 72,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.8448054298978462
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 73,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.30884129247282033
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 74,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.175073916667504
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 0,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.3902006092467296
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 1,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.3795851343920802
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 2,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.920097983544018
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 3,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.5543533795811904
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 4,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.9951886681886073
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 5,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 1.030733159157755
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 6,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 1.728503903092708
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 7,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.37715369037789515
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 8,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.0540389880995917
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 9,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -1.5578486173960506
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 10,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.38166021908253
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 11,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.011887157529397285
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 12,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.6111593486919524
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 13,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.049266629116616
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 14,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.38878052057525636
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 15,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.7425087353879256
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 16,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.619442871577924
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 17,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.7647458624570085
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 18,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.7647552124770236
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 19,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.4187851463088812
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 20,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.7893779398195306
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 21,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.8777524572509101
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 22,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.5837094187868566
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 23,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 0.5512170237990901
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 24,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.780215243675574
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 25,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.806087877185746
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 26,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.0200005968961428
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 27,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.5657787310389608
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 28,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.400692609858954
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 29,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.9046782170417274
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 30,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.782272352687059
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 31,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.3511227875537344
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 32,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.2752242251933836
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 33,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.39281709043669
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 34,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 3.4753840046610094
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 35,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.4717918138519117
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 36,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.010965370375487282
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 37,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.1224710477302473
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 38,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.40018335861667964
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 39,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.817636132070323
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 40,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.7565655434920338
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 41,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.5478194804937608
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 42,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.4296400472061741
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 43,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.177465052088035
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 44,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.9761302142998751
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 45,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 2.0784695296676645
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 46,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.4357532808924631
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 47,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.7738929635289153
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 48,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.9456476854505524
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 49,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.686566070394356
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 50,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.05649933806215657
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 51,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.1319372533862015
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 52,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.2813908213456067
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 53,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.796889662815271
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 54,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.23606797749979,
+      "contrast": 3.305910417010825
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 55,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.648029328143004
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 56,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.8244365029932759
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 57,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.9501729678392046
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 58,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.6504432893053327
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 59,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.414213562373095,
+      "contrast": 0.9920604759055607
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 60,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.673567659168192
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 61,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 0.9725763114591608
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 62,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.23606797749979,
+      "contrast": 4.3767262123240585
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 63,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.2534090879053252
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 64,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.6303599030381797
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 65,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.27656175456219856
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 66,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.4361651148630585
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 67,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.1236428288046412
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 68,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": -1.2625951391492123
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 69,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.435049915708884
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 70,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": -0.03797184916787444
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 71,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.3330067015980553
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 72,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.9476547903010157
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 73,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.5162848336061288
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 74,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 1.6193599698015824
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 75,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.37645924787195284
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 76,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.086748738432227
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 77,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.827959006507381
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 78,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.106679219525084
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 79,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.31991507818591103
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 0,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.4935317401671355
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 1,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.8587948477399223
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 2,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.754824496216758
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 3,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.9671945709331258
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 4,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 1.399710442888157
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 5,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.29025530366917707
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 6,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 2.0984903958416226
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 7,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.3280760008556136
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 8,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.678708503617891
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 9,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.8961061302925977
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 10,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.2440891280723907
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 11,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.0888874947267624
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 12,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.4346329543976353
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 13,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.9591027525812592
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 14,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.6037473684414145
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 15,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.797104301179097
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 16,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 1.5854256466653105
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 17,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 1.1795573387134404
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 18,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.1750452092499657
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 19,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.4168002471499257
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 20,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.0755219434236025
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 21,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.540897955999222
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 22,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.450774093102046
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 23,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.39011618112087
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 24,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.888831302143801
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 25,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.9708071513978833
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 26,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 3.7160556357268746
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 27,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 6.180063550192649
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 28,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.7031466970823246
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 29,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 1.321220312519003
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 30,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.004621251569084
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 31,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.0472196905512092
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 32,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.646555300363705
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 33,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.191342473838493
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 34,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.8533525214996054
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 35,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.6863981051038763
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 36,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.6359877532513174
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 37,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.024382207569221492
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 38,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.8931203303810307
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 39,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.9805473129925737
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 40,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.2228342050383745
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 41,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.6525183399264627
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 42,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 4.0622772236684135
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 43,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 2.275782401183342
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 44,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.667806914775177
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 45,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": -0.2869470324615264
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 46,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 4.087434952481496
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 47,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.3856524326614448
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 48,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 2.3653040099025944
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 49,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.1385286164764103
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 50,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.467999620443539
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 51,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.822253698925703
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 52,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.3758653335102906
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 53,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 3.4162105501616438
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 54,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.971946553208248
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 55,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.5874087631679146
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 56,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.2768843915786299
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 57,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.9618049503413175
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 58,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.897382331932711
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 59,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.7010689969959856
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 60,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 1.9207004601049977
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 61,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.3902917676663566
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 62,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 6.9816956678118025
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 63,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.665496052791507
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 64,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.882388978673955
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 65,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.690761555364432
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 66,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.478325344583148
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 67,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.414213562373095,
+      "contrast": 0.641823212138739
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 68,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.6943450032072747
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 69,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.488023653030595
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 70,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 3.1379434984801655
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 71,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.440473567647999
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 72,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 2.1623790029520364
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 73,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.7652373021386687
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 74,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": -0.16468484929771066
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 75,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.564904239217558
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 76,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.2187919116552663
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 77,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.130129308795116
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 78,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 6.883319014056362
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 79,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.9973908015055812
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 80,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 2.3988087965147926
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 81,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.6465536274143417
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 82,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.714752383421006
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 83,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.0777817638205
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 0,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.0298370233387857
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 1,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.051445281543028
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 2,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.5175447424254287
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 3,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 0.6602416726503719
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 4,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.239890180111047
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 5,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.223958794050503
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 6,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.963566775548074
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 7,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 0.6125623347127025
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 8,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.2284182711974552
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 9,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.59395909711759
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 10,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.446008732641804
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 11,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.1078474746468245
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 12,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.919006179824173
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 13,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.414213562373095,
+      "contrast": 1.042992078813981
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 14,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.0190162799693603
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 15,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 1.1052451064632045
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 16,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 2.2579669285545094
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 17,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 0.9404856722767896
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 18,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.9130797090392164
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 19,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.9773386095838674
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 20,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 9.061595727058805
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 21,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 2.0,
+      "contrast": 0.4009646538963203
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 22,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 2.1703451528017936
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 23,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.7602325241124106
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 24,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 2.3345190949292984
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 25,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.6935088105440066
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 26,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 2.303845765170845
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 27,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.546165260555302
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 28,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 6.715589312712403
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 29,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.4470055177860814
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 30,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.1822398361111226
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 31,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.9849242629423358
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 32,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.2412670336194367
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 33,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 7.986132225183404
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 34,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 2.7934754881548933
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 35,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 0.33095150227787684
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 36,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.183918356446853
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 37,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 4.39882471145625
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 38,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.7670323796701375
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 39,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.1016345414419888
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 40,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 3.414213562373095,
+      "contrast": 0.3094519904065187
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 41,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.1260680664906353
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 42,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.1613435112451178
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 43,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 4.47213595499958,
+      "contrast": 0.3252607193092416
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 44,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 3.847921467818601
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 45,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.21708017851173622
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 46,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.603348254777824
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 47,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.896880277108991
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 48,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.9060155137035721
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 49,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 6.784835682150625
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 50,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 1.4163256461655642
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 51,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 0.6262202403870951
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 52,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.8394943147794827
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 53,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": -0.3969967544963371
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 54,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.8284271247461903,
+      "contrast": 0.6564768067269746
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 55,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.058972882005879
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 56,
+      "shared_miss": false,
+      "wnet": false,
+      "width": 4.0,
+      "contrast": 2.743386664664257
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 57,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.8941666776755675
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 58,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.571593456636162
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 59,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 3.1751129875484914
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 60,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.299571123453948
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 61,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 2.9935165313912258
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 62,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.540193282267669
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 63,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 1.3315117230836826
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 64,
+      "shared_miss": true,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 1.1428908750354978
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 65,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": 5.030188243952235
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 66,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.967402041440099
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 67,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.690384925056854
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 68,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.0,
+      "contrast": -0.7477666136926011
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 69,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 2.8284271247461903,
+      "contrast": 3.1778682755951344
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 70,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 4.896928108702987
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 71,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 5.0231839145090085
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 72,
+      "shared_miss": false,
+      "wnet": true,
+      "width": 4.47213595499958,
+      "contrast": 6.342666873116947
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 73,
+      "shared_miss": true,
+      "wnet": false,
+      "width": 2.0,
+      "contrast": 1.3109846396666143
+    }
+  ]
+}

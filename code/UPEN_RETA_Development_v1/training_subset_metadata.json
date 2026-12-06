@@ -1,0 +1,290 @@
+{
+  "images/train/img/IDRiD_01.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "0042d397fa347dca2471ab92df4a491faadccbe955cf766b5b8dfa057a957c83"
+  },
+  "images/train/img/IDRiD_12.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "0eb1d4dc4d0a2358818ccb6a1fd46abaca1c01112d16ed8441b7865db6bdc0b3"
+  },
+  "images/train/img/IDRiD_15.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "39eba35a022a9a6044360965f7ee07f0b4f933dcaf5d1a2f3c670a12b7bbbff4"
+  },
+  "images/train/img/IDRiD_19.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "63373fac6beec8aa6addb0703d6b20b96949bb4444befeee8e0d1c892e13590b"
+  },
+  "images/train/img/IDRiD_22.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "e4b62889a7b3e1ae05361679cbea8192934f14eb1ad112b68f13ce9b704f9cd6"
+  },
+  "images/train/img/IDRiD_23.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "d24a8bdafcf31c1204f3a16a33c681fc098f80a3a7507bb7cf61f0af33ab2bd4"
+  },
+  "images/train/img/IDRiD_29.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "ef46be20ca1b6142ad884a4483fd2e885323d6e4533d0f6062b1fb580f42d6f1"
+  },
+  "images/train/img/IDRiD_35.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "fff20c4df4b0782b21de543b9385f42707c6092ccc4453a1126364c7da28f7ad"
+  },
+  "images/train/img/IDRiD_41.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "51577df1570cc7f3272df85a7ffbe952e153af9c57ce96c9727ef6789bd6d432"
+  },
+  "images/train/img/IDRiD_43.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "bb6b7311ff3dc7644f840e1a198ea27372d5f5234bb36f9664b9b67260809557"
+  },
+  "images/train/img/IDRiD_44.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "e2d2a1c67d6940ec9337dc231b04159a8cf2e8e75857ba0849de6950ba4bc0b9"
+  },
+  "images/train/img/IDRiD_52.jpg": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "c6eff7f58275b5f95f9d5e8cfbe98e0d9f07777316d716425add8dfc4d1775b8"
+  },
+  "images/train/mask/IDRiD_01_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "80a6309e54063a9ce7afb465bf184525cc51f20aabab5f3188135a4c162746d2"
+  },
+  "images/train/mask/IDRiD_12_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "001bbaa506f9e5199f90d8c1866aad57b7560d664a8f3f6aba1012a6bba6ca82"
+  },
+  "images/train/mask/IDRiD_15_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "214e4a7bb2565bc8f8f3495a9bf147e181b42f597ef2f9523595bafc8d31c043"
+  },
+  "images/train/mask/IDRiD_19_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "88fc9b475cdb262a39c76a59348870a8ee576948688674476ad16e6f75581535"
+  },
+  "images/train/mask/IDRiD_22_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "0e68945fb7665d4f10badd7bd3263511fbd54ba06adfa8f3d02ab0608c00bba2"
+  },
+  "images/train/mask/IDRiD_23_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "899d7df1768019c7aca38f716f0ce483e81a2f1285f2b62f46a18fbc29f4e509"
+  },
+  "images/train/mask/IDRiD_29_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "95b1c743059be9b7f79edf1013a95335674c14d6fdbfc752b3f18d324cff7873"
+  },
+  "images/train/mask/IDRiD_35_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "077d3ac93501f83e97409dbfb205906450dfb74659048e9bfb09d561aa7434f2"
+  },
+  "images/train/mask/IDRiD_41_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "a18dbfc539d34748d657bc37af61a07fb241b024c5c611eeee069a9e79ff1ab6"
+  },
+  "images/train/mask/IDRiD_43_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "f6e58972f3e0ae919bf7ff115169babeff9732ea4fb4af6de0562a8d2bf7bea3"
+  },
+  "images/train/mask/IDRiD_44_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "3ad74e022b1368bb14bda5b06baffb812dd7f6ba48ece029a328fd969363cb4c"
+  },
+  "images/train/mask/IDRiD_52_mask.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "1",
+    "sha256": "74cadea4fff5e87a5cc434ed7abb9e0ce40e5056696c15534dc1c078f61cb0d9"
+  },
+  "images/train/vessel/IDRiD_01_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "3f6e4638f1e90a4eb775aba3bd10116e0c01d39754bbe108d04c8c0550654eae"
+  },
+  "images/train/vessel/IDRiD_12_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "9a3580510cb2e617ce8293a1de4db82abe077f9a94f7b09118e248413dcedd09"
+  },
+  "images/train/vessel/IDRiD_15_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "aa988e7cce7b754a7c95aec4bf9687c90e64eff6e90a7d64bc28bfffe4304701"
+  },
+  "images/train/vessel/IDRiD_19_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "bc91dcbe5ae792a30873e48c056caf798305e267b83b6ae0f12cece298e76f3f"
+  },
+  "images/train/vessel/IDRiD_22_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "31f83070b94795bb40428ad8b7c2e0743a9abfb59af44e44953fc3985fbe3da6"
+  },
+  "images/train/vessel/IDRiD_23_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "9eb5a48908b2ccb4c3b1a6f2c5aefa6c36570465edd26b4e4e1939be67cd26b2"
+  },
+  "images/train/vessel/IDRiD_29_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "84a9bffafae85bc288a9e2fe391690d00c0afd764dd103657acf4e0285ddaf76"
+  },
+  "images/train/vessel/IDRiD_35_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "f22403343608430d8f0ab27dda2a1d34c9ce0a7db642bd15244065a8c51d7280"
+  },
+  "images/train/vessel/IDRiD_41_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "20d22b6b2a57082bb956ddf05585b9509239c4b5e0d30607812caba1e920a4d4"
+  },
+  "images/train/vessel/IDRiD_43_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "4f6d9f125c8033c12e4238836f907a4adce50c92c8d5000adf4b1e27d8e22ef1"
+  },
+  "images/train/vessel/IDRiD_44_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "8e29347993b7c2aa3bcdad92a97ee8b32f704fabea9204d27ec86cc1be43efd0"
+  },
+  "images/train/vessel/IDRiD_52_vessel.png": {
+    "shape": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "43787bfdfde57f6ad91771db6412bba9ca6779f3920178022640cd7247af6fe8"
+  }
+}

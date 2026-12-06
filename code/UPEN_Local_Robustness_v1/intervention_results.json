@@ -1,0 +1,731 @@
+{
+  "scope": "four source development eyes; no fit or independent data",
+  "torch": "2.7.1+cpu",
+  "threshold": 0.5,
+  "manifest_sha256": "fba4e2753f0565e11f4fd80201ab2ce1463711892919d7f8fcb05fb791be4974",
+  "rows": [
+    {
+      "eye": 21,
+      "eligible": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        13,
+        17,
+        20,
+        23,
+        24,
+        26,
+        28,
+        30,
+        32,
+        35,
+        36,
+        37
+      ],
+      "results": {
+        "clean": {
+          "connected": 18,
+          "decisions": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8581199332139768,
+            "precision": 0.8510833566098719,
+            "recall": 0.8652738336713995,
+            "false_positive_pixels": 3732,
+            "false_negative_pixels": 3321
+          },
+          "changed": 0
+        },
+        "target0.35": {
+          "connected": 17,
+          "decisions": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8572348820355906,
+            "precision": 0.8507951730200591,
+            "recall": 0.8637728194726166,
+            "false_positive_pixels": 3734,
+            "false_negative_pixels": 3358
+          },
+          "changed": 533
+        },
+        "placebo0.35": {
+          "connected": 18,
+          "decisions": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8579993561886368,
+            "precision": 0.8510816636066098,
+            "recall": 0.8650304259634889,
+            "false_positive_pixels": 3731,
+            "false_negative_pixels": 3327
+          },
+          "changed": 533
+        },
+        "target0.70": {
+          "connected": 16,
+          "decisions": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8562269400592754,
+            "precision": 0.8510962363220971,
+            "recall": 0.8614198782961461,
+            "false_positive_pixels": 3715,
+            "false_negative_pixels": 3416
+          },
+          "changed": 553
+        },
+        "placebo0.70": {
+          "connected": 18,
+          "decisions": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8580397207074874,
+            "precision": 0.8512396694214877,
+            "recall": 0.864949290060852,
+            "false_positive_pixels": 3726,
+            "false_negative_pixels": 3329
+          },
+          "changed": 553
+        }
+      }
+    },
+    {
+      "eye": 25,
+      "eligible": [
+        0,
+        6,
+        7,
+        13,
+        14,
+        16,
+        19,
+        22,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35
+      ],
+      "results": {
+        "clean": {
+          "connected": 14,
+          "decisions": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8025479961072282,
+            "precision": 0.9125588507504728,
+            "recall": 0.7162076806467913,
+            "false_positive_pixels": 2173,
+            "false_negative_pixels": 8986
+          },
+          "changed": 0
+        },
+        "target0.35": {
+          "connected": 14,
+          "decisions": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8012681993694428,
+            "precision": 0.9122771638299588,
+            "recall": 0.714344365841334,
+            "false_positive_pixels": 2175,
+            "false_negative_pixels": 9045
+          },
+          "changed": 400
+        },
+        "placebo0.35": {
+          "connected": 14,
+          "decisions": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.802357480398577,
+            "precision": 0.9126303498812256,
+            "recall": 0.7158602829711975,
+            "false_positive_pixels": 2170,
+            "false_negative_pixels": 8997
+          },
+          "changed": 400
+        },
+        "target0.70": {
+          "connected": 13,
+          "decisions": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.7993899411222246,
+            "precision": 0.9115838861025723,
+            "recall": 0.7117862556846892,
+            "false_positive_pixels": 2186,
+            "false_negative_pixels": 9126
+          },
+          "changed": 456
+        },
+        "placebo0.70": {
+          "connected": 14,
+          "decisions": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8020822267077446,
+            "precision": 0.9127911662771017,
+            "recall": 0.7153233956543709,
+            "false_positive_pixels": 2164,
+            "false_negative_pixels": 9014
+          },
+          "changed": 456
+        }
+      }
+    },
+    {
+      "eye": 27,
+      "eligible": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        14,
+        15,
+        18,
+        26,
+        27,
+        30,
+        32,
+        35,
+        36,
+        37
+      ],
+      "results": {
+        "clean": {
+          "connected": 14,
+          "decisions": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8298318950824378,
+            "precision": 0.8672191390430478,
+            "recall": 0.7955350693130612,
+            "false_positive_pixels": 3541,
+            "false_negative_pixels": 5944
+          },
+          "changed": 0
+        },
+        "target0.35": {
+          "connected": 14,
+          "decisions": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8292717967136571,
+            "precision": 0.8675509130532802,
+            "recall": 0.7942279247359912,
+            "false_positive_pixels": 3525,
+            "false_negative_pixels": 5982
+          },
+          "changed": 416
+        },
+        "placebo0.35": {
+          "connected": 14,
+          "decisions": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8297505831688499,
+            "precision": 0.8672868449679283,
+            "recall": 0.79532867806405,
+            "false_positive_pixels": 3538,
+            "false_negative_pixels": 5950
+          },
+          "changed": 416
+        },
+        "target0.70": {
+          "connected": 13,
+          "decisions": [
+            true,
+            true,
+            false,
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8281898736452361,
+            "precision": 0.8672363170970413,
+            "recall": 0.7925079976608992,
+            "false_positive_pixels": 3527,
+            "false_negative_pixels": 6032
+          },
+          "changed": 441
+        },
+        "placebo0.70": {
+          "connected": 14,
+          "decisions": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8296184630845985,
+            "precision": 0.867284529661176,
+            "recall": 0.7950878882735372,
+            "false_positive_pixels": 3537,
+            "false_negative_pixels": 5957
+          },
+          "changed": 441
+        }
+      }
+    },
+    {
+      "eye": 29,
+      "eligible": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        13,
+        14,
+        15,
+        18,
+        20,
+        23,
+        24,
+        25,
+        27,
+        29,
+        30
+      ],
+      "results": {
+        "clean": {
+          "connected": 17,
+          "decisions": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8260345371246267,
+            "precision": 0.8506972301814709,
+            "recall": 0.80276155454611,
+            "false_positive_pixels": 3908,
+            "false_negative_pixels": 5471
+          },
+          "changed": 0
+        },
+        "target0.35": {
+          "connected": 16,
+          "decisions": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8252890200226392,
+            "precision": 0.8503307712898168,
+            "recall": 0.8016800057682602,
+            "false_positive_pixels": 3914,
+            "false_negative_pixels": 5501
+          },
+          "changed": 568
+        },
+        "placebo0.35": {
+          "connected": 17,
+          "decisions": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8260893761478101,
+            "precision": 0.850854063968818,
+            "recall": 0.8027255029201817,
+            "false_positive_pixels": 3903,
+            "false_negative_pixels": 5472
+          },
+          "changed": 568
+        },
+        "target0.70": {
+          "connected": 16,
+          "decisions": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8237305141115921,
+            "precision": 0.8498638960242303,
+            "recall": 0.7991563919532771,
+            "false_positive_pixels": 3916,
+            "false_negative_pixels": 5571
+          },
+          "changed": 604
+        },
+        "placebo0.70": {
+          "connected": 17,
+          "decisions": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixels": {
+            "dice": 0.8260990591422792,
+            "precision": 0.8511988986194501,
+            "recall": 0.8024370899127551,
+            "false_positive_pixels": 3891,
+            "false_negative_pixels": 5480
+          },
+          "changed": 604
+        }
+      }
+    }
+  ],
+  "contrast_net_loss_vs_placebo": {
+    "0.35": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "0.70": [
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  "gate": true
+}

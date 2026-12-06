@@ -1,0 +1,32 @@
+{
+  "verified": true,
+  "edits_recomputed_and_matched": true,
+  "sha256": "b125cc32cc4ad344a095bc7413134a6cfa2851266218635cadeaa69e3a8d0d18",
+  "pairs": 76,
+  "decisions": 456,
+  "summary": {
+    "clean": {
+      "positive": 0,
+      "negative_total": 2,
+      "new_negative_joins": 0
+    },
+    "positive_edit": {
+      "positive": 12,
+      "negative_total": 2,
+      "new_negative_joins": 0
+    },
+    "negative_edit": {
+      "positive": 0,
+      "negative_total": 2,
+      "new_negative_joins": 0
+    },
+    "analysis": {
+      "extra_recoveries_vs_control": 12,
+      "eyes_favoring_positive_edit": 7
+    }
+  },
+  "cross_model_path_overlap": 2,
+  "cross_model_path_union": 19,
+  "cross_model_comparison": "Same locations; different models/preprocessing, descriptive only",
+  "scope": "Annotator-guided RETA development diagnostic; no fitting or independent test"
+}

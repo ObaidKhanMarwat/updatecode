@@ -1,0 +1,26 @@
+{
+  "record_origin": "Completed user-provided Kaggle training log and whole-image development summary, December 2026",
+  "completed_epochs": 60,
+  "training_finished": true,
+  "official_test_images_used": 0,
+  "fit_eye_ids": [22,23,24,26,28,30,31,32,33,34,35,36,37,38,39,40],
+  "development_eye_ids": [21,25,27,29],
+  "checkpoint_epoch": 19,
+  "epoch19_validation_loss": 0.702509293059508,
+  "epoch19_pooled_validation_patch_dice": 0.8036573140896586,
+  "epoch60_pooled_validation_patch_dice": 0.8006454214093848,
+  "checkpoint_sha256": "e69e4c454e0ac8b76b184745d43baa68f5d34977f9a0a7497c52ef5f014ae633",
+  "protocol_fingerprint": "91403937248807430e2b57cdeba17cd5e6736d3cf1693ec0875ff08e82dcad80",
+  "amp_incident": "Nonfinite gradient at epoch 6 batch 4 with FP16 scale 65536; diagnostic and successful retry at scale 1024.",
+  "epoch19_whole_image_dev": {
+    "aggregation": "uniform overlap probability averaging, threshold strictly >0.50, within reference field of view",
+    "mean_dice": 0.8132342464752353,
+    "mean_foreground_iou": 0.6859993864636934,
+    "by_eye": {
+      "21": {"dice": 0.8472485954231349, "foreground_iou": 0.7349794518221648},
+      "25": {"dice": 0.7771679075412569, "foreground_iou": 0.6355475231097416},
+      "27": {"dice": 0.818782378915893, "foreground_iou": 0.6931681040826538},
+      "29": {"dice": 0.8097381040206566, "foreground_iou": 0.6803024668402132}
+    }
+  }
+}

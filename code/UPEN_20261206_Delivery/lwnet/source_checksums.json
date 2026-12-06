@@ -1,0 +1,7 @@
+{
+  "models/res_unet_adrian.py": "021f4f37405acf517e247e769dd0a89cf986d66eba733d012027a085617f15cb",
+  "models/get_model.py": "53f79d5275f9d156c64d5fe9f0d6f3af2c33f6110a43533760119e06b30a7d34",
+  "experiments/wnet_drive/model_checkpoint.pth": "91f0cada4b26ece63464b05be60f9b3a51f1bcd1f764081d07d3a35961118de1",
+  "experiments/wnet_drive/config.cfg": "1c042a4f8c6f117ee9ad19976bcd2c0089cce777feeb0e0453f41303c43fd94d",
+  "LICENSE": "7b97def8202bc25dd9f8d75ea69dcdaa4183112cf5ca05391cc7b13558c46bbe"
+}

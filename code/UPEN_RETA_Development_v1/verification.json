@@ -1,0 +1,13 @@
+{
+  "baseline_checks": 1714,
+  "intervention_checked_decisions": 1401,
+  "losses": 48,
+  "affected_eyes": 10,
+  "eyes": 12,
+  "equal_eye_percentage_point_loss": 9.248302485679334,
+  "descriptive_interval": [
+    6.149252983150767,
+    12.125653818002958
+  ],
+  "scope": "fresh development only; 12 eyes not assumed 12 documented distinct patients"
+}

@@ -1,0 +1,400 @@
+{
+  "manifest_sha256": "fba4e2753f0565e11f4fd80201ab2ce1463711892919d7f8fcb05fb791be4974",
+  "checkpoint_sha256": "e69e4c454e0ac8b76b184745d43baa68f5d34977f9a0a7497c52ef5f014ae633",
+  "source_archive_sha256": "7cdf93de3064ab0f0655d43a0f5a0e0cb74e36ea40b717ba2a313cf20e32b2e4",
+  "development_exploratory": true,
+  "training": false,
+  "prediction_rerun": false,
+  "official_test_images": 0,
+  "primary_descriptive_metrics": {
+    "contrast": "path median of local green background median minus centerline green (0\u2013255 pixel scale); local radial band 5\u20139 px, annotated-vessel clearance >=2 px, within FOV; require 12 background pixels at >=10 nodes",
+    "median_edt": "median distance from centerline pixels to foreground-mask boundary proxy; pixels"
+  },
+  "secondary_metrics": {
+    "straightness": "end-to-end distance divided by path length",
+    "fov_clearance": "median distance to field-of-view edge in pixels"
+  },
+  "aggregation": "within-image connected-failed comparisons, equal-image summary; metric matching uses identical median EDT to six decimals; no p-values",
+  "images": {
+    "21": {
+      "connected": 34,
+      "failed": 4,
+      "metrics": {
+        "contrast": {
+          "connected": {
+            "n": 34,
+            "median": 11.5,
+            "q1": 7.625,
+            "q3": 14.1875
+          },
+          "failed": {
+            "n": 4,
+            "median": 4.0,
+            "q1": 3.0,
+            "q3": 5.25
+          },
+          "within_image": {
+            "comparisons": 136,
+            "probability_connected_higher": 0.9301470588235294,
+            "median_connected_minus_failed": 7.0
+          }
+        },
+        "median_edt": {
+          "connected": {
+            "n": 34,
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 2.0
+          },
+          "failed": {
+            "n": 4,
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 1.0
+          },
+          "within_image": {
+            "comparisons": 136,
+            "probability_connected_higher": 0.7352941176470589,
+            "median_connected_minus_failed": 0.0
+          }
+        },
+        "straightness": {
+          "connected": {
+            "n": 34,
+            "median": 0.8740536245862918,
+            "q1": 0.8214808158789099,
+            "q3": 0.9314891655528554
+          },
+          "failed": {
+            "n": 4,
+            "median": 0.887921336286243,
+            "q1": 0.8518098602710666,
+            "q3": 0.9085607834819016
+          },
+          "within_image": {
+            "comparisons": 136,
+            "probability_connected_higher": 0.5073529411764706,
+            "median_connected_minus_failed": 0.00022346664385108905
+          }
+        },
+        "fov_clearance": {
+          "connected": {
+            "n": 34,
+            "median": 100.56511435529026,
+            "q1": 32.091177737670144,
+            "q3": 146.27016900077868
+          },
+          "failed": {
+            "n": 4,
+            "median": 95.878848796332,
+            "q1": 78.56827319449799,
+            "q3": 121.17094326173992
+          },
+          "within_image": {
+            "comparisons": 136,
+            "probability_connected_higher": 0.45588235294117646,
+            "median_connected_minus_failed": -5.100651686406067
+          }
+        }
+      },
+      "contrast_same_width": {
+        "comparisons": 72,
+        "probability_connected_higher": 0.8680555555555556,
+        "median_connected_minus_failed": 4.0
+      }
+    },
+    "25": {
+      "connected": 21,
+      "failed": 15,
+      "metrics": {
+        "contrast": {
+          "connected": {
+            "n": 21,
+            "median": 6.0,
+            "q1": 4.75,
+            "q3": 9.0
+          },
+          "failed": {
+            "n": 15,
+            "median": 2.0,
+            "q1": 1.5,
+            "q3": 4.0
+          },
+          "within_image": {
+            "comparisons": 315,
+            "probability_connected_higher": 0.8825396825396825,
+            "median_connected_minus_failed": 3.75
+          }
+        },
+        "median_edt": {
+          "connected": {
+            "n": 21,
+            "median": 1.7071067811865475,
+            "q1": 1.4142135623730951,
+            "q3": 2.0
+          },
+          "failed": {
+            "n": 15,
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 1.0
+          },
+          "within_image": {
+            "comparisons": 315,
+            "probability_connected_higher": 0.8968253968253969,
+            "median_connected_minus_failed": 0.7071067811865475
+          }
+        },
+        "straightness": {
+          "connected": {
+            "n": 21,
+            "median": 0.8493837548116657,
+            "q1": 0.8177265808892094,
+            "q3": 0.880768256942444
+          },
+          "failed": {
+            "n": 15,
+            "median": 0.8409656930955769,
+            "q1": 0.810234313399681,
+            "q3": 0.867445494899374
+          },
+          "within_image": {
+            "comparisons": 315,
+            "probability_connected_higher": 0.6,
+            "median_connected_minus_failed": 0.02043894898868237
+          }
+        },
+        "fov_clearance": {
+          "connected": {
+            "n": 21,
+            "median": 90.34891513639096,
+            "q1": 44.974198384645916,
+            "q3": 157.32537701058158
+          },
+          "failed": {
+            "n": 15,
+            "median": 119.50418410041456,
+            "q1": 61.34996096101476,
+            "q3": 173.74584593912073
+          },
+          "within_image": {
+            "comparisons": 315,
+            "probability_connected_higher": 0.4222222222222222,
+            "median_connected_minus_failed": -18.4894869791124
+          }
+        }
+      },
+      "contrast_same_width": {
+        "comparisons": 57,
+        "probability_connected_higher": 0.8245614035087719,
+        "median_connected_minus_failed": 2.5
+      }
+    },
+    "27": {
+      "connected": 29,
+      "failed": 9,
+      "metrics": {
+        "contrast": {
+          "connected": {
+            "n": 29,
+            "median": 11.0,
+            "q1": 8.0,
+            "q3": 15.0
+          },
+          "failed": {
+            "n": 9,
+            "median": 2.0,
+            "q1": 1.0,
+            "q3": 3.0
+          },
+          "within_image": {
+            "comparisons": 261,
+            "probability_connected_higher": 0.9712643678160919,
+            "median_connected_minus_failed": 8.5
+          }
+        },
+        "median_edt": {
+          "connected": {
+            "n": 29,
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 2.0
+          },
+          "failed": {
+            "n": 9,
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 1.0
+          },
+          "within_image": {
+            "comparisons": 261,
+            "probability_connected_higher": 0.7413793103448276,
+            "median_connected_minus_failed": 0.0
+          }
+        },
+        "straightness": {
+          "connected": {
+            "n": 29,
+            "median": 0.8991673190847053,
+            "q1": 0.8615706580780395,
+            "q3": 0.923895197834384
+          },
+          "failed": {
+            "n": 9,
+            "median": 0.880768256942444,
+            "q1": 0.8727251574504845,
+            "q3": 0.9128813135345506
+          },
+          "within_image": {
+            "comparisons": 261,
+            "probability_connected_higher": 0.524904214559387,
+            "median_connected_minus_failed": 0.004775637559966794
+          }
+        },
+        "fov_clearance": {
+          "connected": {
+            "n": 29,
+            "median": 121.63208721460938,
+            "q1": 49.61214250368986,
+            "q3": 161.39780907316756
+          },
+          "failed": {
+            "n": 9,
+            "median": 86.44274152851665,
+            "q1": 50.450752112147626,
+            "q3": 97.016764820225
+          },
+          "within_image": {
+            "comparisons": 261,
+            "probability_connected_higher": 0.6360153256704981,
+            "median_connected_minus_failed": 31.663902752568575
+          }
+        }
+      },
+      "contrast_same_width": {
+        "comparisons": 135,
+        "probability_connected_higher": 0.9444444444444444,
+        "median_connected_minus_failed": 5.0
+      }
+    },
+    "29": {
+      "connected": 22,
+      "failed": 9,
+      "metrics": {
+        "contrast": {
+          "connected": {
+            "n": 22,
+            "median": 12.0,
+            "q1": 8.0,
+            "q3": 14.875
+          },
+          "failed": {
+            "n": 9,
+            "median": 3.0,
+            "q1": 1.5,
+            "q3": 3.5
+          },
+          "within_image": {
+            "comparisons": 198,
+            "probability_connected_higher": 1.0,
+            "median_connected_minus_failed": 9.0
+          }
+        },
+        "median_edt": {
+          "connected": {
+            "n": 22,
+            "median": 1.8535533905932737,
+            "q1": 1.0,
+            "q3": 2.0
+          },
+          "failed": {
+            "n": 9,
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 1.0
+          },
+          "within_image": {
+            "comparisons": 198,
+            "probability_connected_higher": 0.8409090909090909,
+            "median_connected_minus_failed": 0.8535533905932737
+          }
+        },
+        "straightness": {
+          "connected": {
+            "n": 22,
+            "median": 0.8836942201215978,
+            "q1": 0.8282682926226763,
+            "q3": 0.9293851442548775
+          },
+          "failed": {
+            "n": 9,
+            "median": 0.8489623772139814,
+            "q1": 0.8177265808892092,
+            "q3": 0.9004605808503868
+          },
+          "within_image": {
+            "comparisons": 198,
+            "probability_connected_higher": 0.6464646464646465,
+            "median_connected_minus_failed": 0.03187784795595894
+          }
+        },
+        "fov_clearance": {
+          "connected": {
+            "n": 22,
+            "median": 102.75598961146281,
+            "q1": 56.555889129883106,
+            "q3": 140.19590024803819
+          },
+          "failed": {
+            "n": 9,
+            "median": 120.5,
+            "q1": 53.74151994624887,
+            "q3": 180.00402773357217
+          },
+          "within_image": {
+            "comparisons": 198,
+            "probability_connected_higher": 0.41414141414141414,
+            "median_connected_minus_failed": -20.076748601075497
+          }
+        }
+      },
+      "contrast_same_width": {
+        "comparisons": 63,
+        "probability_connected_higher": 1.0,
+        "median_connected_minus_failed": 4.5
+      }
+    }
+  },
+  "macro": {
+    "contrast": {
+      "images": 4,
+      "image_mean_probability_connected_higher": 0.945987777294826,
+      "images_above_half": 4,
+      "image_median_of_pair_differences": 7.75
+    },
+    "median_edt": {
+      "images": 4,
+      "image_mean_probability_connected_higher": 0.8036019789315936,
+      "images_above_half": 4,
+      "image_median_of_pair_differences": 0.35355339059327373
+    },
+    "straightness": {
+      "images": 4,
+      "image_mean_probability_connected_higher": 0.5696804505501261,
+      "images_above_half": 4,
+      "image_median_of_pair_differences": 0.012607293274324582
+    },
+    "fov_clearance": {
+      "images": 4,
+      "image_mean_probability_connected_higher": 0.48206532874382774,
+      "images_above_half": 1,
+      "image_median_of_pair_differences": -11.795069332759233
+    },
+    "contrast_same_width": {
+      "images": 4,
+      "image_mean_probability_connected_higher": 0.909265350877193,
+      "images_above_half": 4,
+      "image_median_of_pair_differences": 4.25
+    }
+  }
+}

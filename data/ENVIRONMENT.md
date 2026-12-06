@@ -1,0 +1,5 @@
+# Runtime notes
+- Frozen Kaggle and shorter training pilots used one NVIDIA Tesla T4, CUDA 13.0 build, Python 3.13.16, PyTorch 2.11.0+cu130, causal-conv1d 1.6.2.post1+cu.13.0.torch.2.11, and mamba-ssm 2.3.2.post1+cu.13.0.torch.2.11. Use the recorded wheels or an equivalent verified environment. The wheels are not bundled; see the source setup scripts' SHA-256 manifests.
+- Little W-Net CPU investigations used the authors' pinned implementation and DRIVE checkpoint (SHA-256 `91f0cada4b26ece63464b05be60f9b3a51f1bcd1f764081d07d3a35961118de1`), PyTorch 2.7.1 CPU, SciPy, NumPy and Pillow. The CHASE reproduction program points to the pinned source checkpoint.
+- To rerun a Kaggle cell, inspect paths in the supplied source and bind private data you obtained from the official links. Run input checks; do not choose thresholds or configurations based on official test data. CPU checks, frozen inference, evidence verification and optimizer updates are distinguished in the execution logs.
+- Keep `paper/` and `latex/` paired. The original `llncs.cls` and `splncs04.bst` were retained rather than approximated in Word or by adapting another Springer template.

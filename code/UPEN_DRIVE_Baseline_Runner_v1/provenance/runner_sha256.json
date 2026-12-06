@@ -1,0 +1,17 @@
+{
+  "PLAN.md": "2ef774dbfce3e4908c6d388f8d1d5c500b2f0f16fe2a7d2eb30af59317938d0d",
+  "README.md": "e9f901db93ea8c58370ff584c8f7cb32a5e638c07afe1218ff27936e2954b19c",
+  "baseline_runner.py": "af3041eeec766bcab82e49f92b2dcded014c7cbc764ef9f34a4141d3b971b6d7",
+  "checkpoint_contract.py": "659b801ec167af4eda921422189f9060470bf768fd4361e0f2ad06573acf29b7",
+  "input_contract.py": "ebc7327c634ecd34bc4f29cbe0dee3e4d2d85eafe28c7150eeec2b0e996042c7",
+  "metrics.py": "5ba7a1f68c6984263f79a12420e5d142f67b611e32a8e002e18e7262c58f0d08",
+  "provenance/DRIVE_split_verified.csv": "17e723b1140bfc4a1cf9d0b7044bafb2aa17acd7fda957eda33a60f7a81f554d",
+  "provenance/frozen_patch_index.csv": "89d90e2afbfe49c814db7039f8815624c9bcd12f8f363b89094a256df5974b2e",
+  "provenance/source.json": "fe1f6ac541353413d0b25267c3643500c295d384cb0103e1d82b30f25650e2ef",
+  "setup/restore_wheels.py": "e7dff5e2a1bc8b729820371bd8252ab5a6b62602350d1aee23dfc832a31926f7",
+  "test_contracts.py": "aa3f4d60b38b5c0775ec0069b5f11a1de9a29ada735b7c947b658b91b008b079",
+  "upen_compat/LICENSE.md": "73f31c069b1239759b1c7f4c60fec78d253ea5be50ba68e511a7af582ce09d57",
+  "upen_compat/PE_utils.py": "bab02802acaf20b579f1060a7b4b2a0370e3a386cbf28da58d96c5b0c669184b",
+  "upen_compat/UPEN_net_model.py": "5a9ed5e94075375948f40a4cd9a234002c9000d5a52b15e084bee1d8ec4d55dd",
+  "upen_compat/__init__.py": "aa4f64fecf76a59655f0cb3a938fc706e5795d3d92e66536e61d0b5bb213734f"
+}

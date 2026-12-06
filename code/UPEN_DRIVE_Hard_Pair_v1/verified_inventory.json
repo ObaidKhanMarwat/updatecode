@@ -1,0 +1,11 @@
+{
+  "pairs": 300,
+  "eye_count": 16,
+  "median_abs_contrast_difference": 0.5868128898224194,
+  "min_eye_pairs": 11,
+  "max_eye_pairs": 45,
+  "median_positive_vessel_width_px": 2.0,
+  "fit_bank_sha256": "657e9bae26995b7c1c36238a061f36771338ec363f7a49bf314277280fa78328",
+  "no_model_run": true,
+  "official_test_images_read": 0
+}

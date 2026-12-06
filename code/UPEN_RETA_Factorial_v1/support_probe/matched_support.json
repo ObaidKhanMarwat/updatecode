@@ -1,0 +1,311 @@
+{
+  "scope": "post-hoc geometry-matched RETA development comparison; not an independent confirmation",
+  "thresholds": [
+    0.5,
+    0.45,
+    0.4,
+    0.3,
+    0.2,
+    0.1
+  ],
+  "matched": 0,
+  "eyes_with_match": 0,
+  "positives_higher": 0,
+  "negatives_higher": 0,
+  "ties": 0,
+  "positive_by_threshold": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "negative_by_threshold": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "per_eye": [
+    {
+      "eye": "IDRiD_01",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": "IDRiD_12",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": "IDRiD_15",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": "IDRiD_19",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": "IDRiD_22",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": "IDRiD_23",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": "IDRiD_29",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": "IDRiD_35",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": "IDRiD_41",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": "IDRiD_43",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": "IDRiD_44",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": "IDRiD_52",
+      "pairs": 0,
+      "positives_higher": 0,
+      "negatives_higher": 0,
+      "ties": 0,
+      "positive_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative_by_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "pairs": []
+}

@@ -1,0 +1,34 @@
+{
+  "scope": "descriptive post hoc groups only; no test data",
+  "gained": 62,
+  "lost": 0,
+  "still_missed": 89,
+  "extra_vs_still_missed": {
+    "contrast_q20": {
+      "children": 11,
+      "mean_child_median_difference": 1.5889230539852923,
+      "negative_children": 1,
+      "positive_children": 10
+    },
+    "width": {
+      "children": 11,
+      "mean_child_median_difference": -0.24660944571454405,
+      "negative_children": 5,
+      "positive_children": 1
+    }
+  },
+  "extra_vs_primary_hit": {
+    "contrast_q20": {
+      "children": 11,
+      "mean_child_median_difference": -0.48059054667299445,
+      "negative_children": 6,
+      "positive_children": 5
+    },
+    "width": {
+      "children": 11,
+      "mean_child_median_difference": -0.3813221498420914,
+      "negative_children": 8,
+      "positive_children": 1
+    }
+  }
+}

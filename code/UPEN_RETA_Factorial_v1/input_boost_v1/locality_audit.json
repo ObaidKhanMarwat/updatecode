@@ -1,0 +1,44 @@
+{
+  "scope": "Post-hoc RETA development failure audit, controlled image undo; proxy Little W-Net, not U-PEN",
+  "eye": "IDRiD_35",
+  "negative_cases": 2,
+  "edited_pixels": 15197,
+  "undo_pixels_either_arm": 99,
+  "decisions": {
+    "clean": [
+      false,
+      false
+    ],
+    "full_boost": [
+      true,
+      true
+    ],
+    "undo_local": [
+      false,
+      true
+    ],
+    "undo_equal_remote": [
+      true,
+      true
+    ],
+    "local_only": [
+      true,
+      true
+    ]
+  },
+  "local_counts": [
+    {
+      "edited_pixels_in_corridor": 9,
+      "new_foreground_in_corridor": 17,
+      "new_foreground_outside_reference": 4,
+      "reference_vessel_pixels_in_corridor": 87
+    },
+    {
+      "edited_pixels_in_corridor": 19,
+      "new_foreground_in_corridor": 10,
+      "new_foreground_outside_reference": 5,
+      "reference_vessel_pixels_in_corridor": 79
+    }
+  ],
+  "limitations": "Controls are reference-negative local corridors, not clinical adjudication; only two cases from one eye."
+}

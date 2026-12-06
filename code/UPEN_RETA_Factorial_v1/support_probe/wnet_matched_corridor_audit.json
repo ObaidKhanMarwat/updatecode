@@ -1,0 +1,121 @@
+{
+  "verified": true,
+  "result_sha256": "d57c585133979777e3cc188d49fc97ce03950b340b2839281e4360ffe710d558",
+  "summary": {
+    "total": 398,
+    "both_disconnected_at_050": 320,
+    "pos_support_higher": 161,
+    "neg_support_higher": 60,
+    "ties": 99,
+    "thresholds": [
+      0.5,
+      0.45,
+      0.4,
+      0.3,
+      0.2,
+      0.1
+    ],
+    "positive_counts": [
+      0,
+      23,
+      46,
+      97,
+      140,
+      185
+    ],
+    "negative_counts": [
+      0,
+      3,
+      15,
+      37,
+      58,
+      95
+    ]
+  },
+  "per_eye": [
+    {
+      "eye": "IDRiD_01",
+      "n": 33,
+      "positive_higher": 17,
+      "negative_higher": 4,
+      "tie": 12
+    },
+    {
+      "eye": "IDRiD_12",
+      "n": 25,
+      "positive_higher": 12,
+      "negative_higher": 3,
+      "tie": 10
+    },
+    {
+      "eye": "IDRiD_15",
+      "n": 23,
+      "positive_higher": 8,
+      "negative_higher": 6,
+      "tie": 9
+    },
+    {
+      "eye": "IDRiD_19",
+      "n": 32,
+      "positive_higher": 18,
+      "negative_higher": 8,
+      "tie": 6
+    },
+    {
+      "eye": "IDRiD_22",
+      "n": 24,
+      "positive_higher": 13,
+      "negative_higher": 7,
+      "tie": 4
+    },
+    {
+      "eye": "IDRiD_23",
+      "n": 32,
+      "positive_higher": 21,
+      "negative_higher": 4,
+      "tie": 7
+    },
+    {
+      "eye": "IDRiD_29",
+      "n": 21,
+      "positive_higher": 11,
+      "negative_higher": 2,
+      "tie": 8
+    },
+    {
+      "eye": "IDRiD_35",
+      "n": 25,
+      "positive_higher": 10,
+      "negative_higher": 7,
+      "tie": 8
+    },
+    {
+      "eye": "IDRiD_41",
+      "n": 18,
+      "positive_higher": 8,
+      "negative_higher": 5,
+      "tie": 5
+    },
+    {
+      "eye": "IDRiD_43",
+      "n": 43,
+      "positive_higher": 14,
+      "negative_higher": 8,
+      "tie": 21
+    },
+    {
+      "eye": "IDRiD_44",
+      "n": 30,
+      "positive_higher": 22,
+      "negative_higher": 3,
+      "tie": 5
+    },
+    {
+      "eye": "IDRiD_52",
+      "n": 14,
+      "positive_higher": 7,
+      "negative_higher": 3,
+      "tie": 4
+    }
+  ]
+}

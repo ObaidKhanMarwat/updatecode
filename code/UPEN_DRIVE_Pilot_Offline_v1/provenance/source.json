@@ -1,0 +1,13 @@
+{
+  "commit": "6de4e892140af468c7625ea111796160d52cec7c",
+  "changes": [
+    "Only made PE_utils import relative in model copy; no architecture changes.",
+    "Separate runner does not use the upstream test-as-validation loader or scheduler."
+  ],
+  "sha256": {
+    "UPEN_net_model.py": "5a9ed5e94075375948f40a4cd9a234002c9000d5a52b15e084bee1d8ec4d55dd",
+    "PE_utils.py": "bab02802acaf20b579f1060a7b4b2a0370e3a386cbf28da58d96c5b0c669184b",
+    "__init__.py": "aa4f64fecf76a59655f0cb3a938fc706e5795d3d92e66536e61d0b5bb213734f",
+    "LICENSE.md": "73f31c069b1239759b1c7f4c60fec78d253ea5be50ba68e511a7af582ce09d57"
+  }
+}

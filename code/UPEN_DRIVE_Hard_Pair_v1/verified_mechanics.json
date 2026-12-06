@@ -1,0 +1,38 @@
+{
+  "cpu_pass": true,
+  "training": false,
+  "official_test_images_read": 0,
+  "development_images_read": 0,
+  "bank_eligible": 251,
+  "eligible_by_eye": {
+    "22": 16,
+    "23": 12,
+    "24": 11,
+    "26": 17,
+    "28": 14,
+    "30": 13,
+    "31": 20,
+    "32": 12,
+    "33": 14,
+    "34": 39,
+    "35": 9,
+    "36": 20,
+    "37": 16,
+    "38": 11,
+    "39": 19,
+    "40": 8
+  },
+  "real_training_pairs": [
+    22,
+    26,
+    34,
+    39
+  ],
+  "inputs": 8,
+  "synthetic_loss": 0.8347843289375305,
+  "paired_loss": 0.21104833483695984,
+  "independent_loss": 0.5594290494918823,
+  "parameter_gradient_norm": 7.971293926239014,
+  "parameter_gradient_cosine_vs_independent": 0.28100642561912537,
+  "unchanged_model_state_sha256": "fc9c4645644d9e72722d574d0ca201ce86c6f2f96ca57b48f586284f0d5ecaa2"
+}

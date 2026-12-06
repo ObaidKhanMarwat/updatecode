@@ -1,0 +1,2075 @@
+{
+  "scope": "Exploratory comparison to raw green contrast on constructed same-shape corridors",
+  "count": 342,
+  "raw_green_q25_higher_lower_tied": [
+    333,
+    9,
+    0
+  ],
+  "within_one_byte_n": 23,
+  "within_one_byte_support_higher_lower_tied": [
+    9,
+    7,
+    7
+  ],
+  "weaker_or_equal_green_n": 9,
+  "weaker_or_equal_green_support_higher_lower_tied": [
+    3,
+    3,
+    3
+  ],
+  "rows": [
+    {
+      "eye": "IDRiD_01",
+      "j": 0,
+      "contrast_margin": 0.5376364356530807,
+      "native_support_margin": -0.00390625
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 5,
+      "contrast_margin": 3.516799508692568,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 7,
+      "contrast_margin": 3.6984684118159947,
+      "native_support_margin": 0.01123046875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 13,
+      "contrast_margin": 3.057826282196114,
+      "native_support_margin": 0.16064453125
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 14,
+      "contrast_margin": 4.8300363170860905,
+      "native_support_margin": 0.078857421875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 15,
+      "contrast_margin": 3.9230386926855267,
+      "native_support_margin": 0.082763671875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 16,
+      "contrast_margin": 3.6723369440662275,
+      "native_support_margin": 0.025390625
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 21,
+      "contrast_margin": 3.114046195383679,
+      "native_support_margin": -0.00048828125
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 22,
+      "contrast_margin": 2.7816284438020453,
+      "native_support_margin": 0.0166015625
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 27,
+      "contrast_margin": 3.61676237899702,
+      "native_support_margin": 0.26708984375
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 28,
+      "contrast_margin": 2.3703139698738873,
+      "native_support_margin": -0.015380859375
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 30,
+      "contrast_margin": 1.9524346214125785,
+      "native_support_margin": 0.0361328125
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 31,
+      "contrast_margin": 2.247475042001856,
+      "native_support_margin": 0.0029296875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 33,
+      "contrast_margin": 3.1065387077210858,
+      "native_support_margin": 0.150390625
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 34,
+      "contrast_margin": 5.010154959217651,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 35,
+      "contrast_margin": 5.893727275159613,
+      "native_support_margin": 0.460205078125
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 36,
+      "contrast_margin": 4.478758348400195,
+      "native_support_margin": 0.0546875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 40,
+      "contrast_margin": 4.512397186113567,
+      "native_support_margin": -0.021484375
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 41,
+      "contrast_margin": 2.293128411935921,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 42,
+      "contrast_margin": 6.23068470847825,
+      "native_support_margin": 0.004638671875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 43,
+      "contrast_margin": 3.4662507490711967,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 44,
+      "contrast_margin": 2.571675648996642,
+      "native_support_margin": 0.1455078125
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 45,
+      "contrast_margin": 2.7874506395096184,
+      "native_support_margin": 0.129150390625
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 46,
+      "contrast_margin": 4.25782403844439,
+      "native_support_margin": 0.029296875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 48,
+      "contrast_margin": 2.0059431051163514,
+      "native_support_margin": 0.009521484375
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 49,
+      "contrast_margin": 3.627570422251491,
+      "native_support_margin": 0.2841796875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 50,
+      "contrast_margin": 4.3441025923689836,
+      "native_support_margin": 0.0068359375
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 52,
+      "contrast_margin": 3.0364074801935104,
+      "native_support_margin": 0.02099609375
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 53,
+      "contrast_margin": -1.4365817450430747,
+      "native_support_margin": -0.005126953125
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 54,
+      "contrast_margin": 3.8745800768199103,
+      "native_support_margin": 0.248779296875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 55,
+      "contrast_margin": 2.8754180277410075,
+      "native_support_margin": 0.0009765625
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 56,
+      "contrast_margin": 5.9839104998325965,
+      "native_support_margin": 0.004638671875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 60,
+      "contrast_margin": -0.5971618810832773,
+      "native_support_margin": 0.004638671875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 61,
+      "contrast_margin": 5.438582081923087,
+      "native_support_margin": 0.00146484375
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 65,
+      "contrast_margin": 1.1010066992549579,
+      "native_support_margin": -0.006103515625
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 66,
+      "contrast_margin": 0.20475996968107069,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 67,
+      "contrast_margin": 3.8147220382994504,
+      "native_support_margin": 0.004150390625
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 68,
+      "contrast_margin": 4.560062170659155,
+      "native_support_margin": 0.001953125
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 70,
+      "contrast_margin": 5.152381872519147,
+      "native_support_margin": 0.0009765625
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 71,
+      "contrast_margin": 1.5638032637797963,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_01",
+      "j": 73,
+      "contrast_margin": 1.5685023283358355,
+      "native_support_margin": 0.00537109375
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 2,
+      "contrast_margin": 13.44397672338857,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 3,
+      "contrast_margin": 3.8936087976503106,
+      "native_support_margin": 0.0166015625
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 4,
+      "contrast_margin": 3.704323518238116,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 6,
+      "contrast_margin": 0.16656584657039986,
+      "native_support_margin": 0.391357421875
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 8,
+      "contrast_margin": 7.568912588612545,
+      "native_support_margin": 0.001220703125
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 13,
+      "contrast_margin": 4.721555849968432,
+      "native_support_margin": 0.02490234375
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 14,
+      "contrast_margin": 3.9518836456346715,
+      "native_support_margin": 0.001220703125
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 22,
+      "contrast_margin": 15.468847793340615,
+      "native_support_margin": 0.020263671875
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 24,
+      "contrast_margin": 9.175962441733972,
+      "native_support_margin": 0.002685546875
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 29,
+      "contrast_margin": 8.019294143428374,
+      "native_support_margin": 0.0185546875
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 32,
+      "contrast_margin": 4.513607663247875,
+      "native_support_margin": 0.021240234375
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 36,
+      "contrast_margin": 4.911236460378271,
+      "native_support_margin": 0.081298828125
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 37,
+      "contrast_margin": 8.397427972741719,
+      "native_support_margin": 0.4052734375
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 38,
+      "contrast_margin": 3.7353932488893413,
+      "native_support_margin": -0.0107421875
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 42,
+      "contrast_margin": 9.851288656630853,
+      "native_support_margin": -0.000244140625
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 43,
+      "contrast_margin": 4.8629323077697375,
+      "native_support_margin": 0.002197265625
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 44,
+      "contrast_margin": 7.349103171316685,
+      "native_support_margin": 0.0107421875
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 46,
+      "contrast_margin": 2.829347434672414,
+      "native_support_margin": 0.448974609375
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 47,
+      "contrast_margin": 3.895591156877792,
+      "native_support_margin": 0.17333984375
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 48,
+      "contrast_margin": 7.76930272432668,
+      "native_support_margin": 0.131103515625
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 50,
+      "contrast_margin": 2.1372966264093716,
+      "native_support_margin": 0.005859375
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 53,
+      "contrast_margin": 9.674498247530238,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 59,
+      "contrast_margin": 1.7976957548966475,
+      "native_support_margin": -0.0009765625
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 61,
+      "contrast_margin": 5.187997626432761,
+      "native_support_margin": -0.0009765625
+    },
+    {
+      "eye": "IDRiD_12",
+      "j": 70,
+      "contrast_margin": 3.272222864302929,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 1,
+      "contrast_margin": 1.8587502678296488,
+      "native_support_margin": 0.001708984375
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 3,
+      "contrast_margin": 3.491640603538986,
+      "native_support_margin": 0.00439453125
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 4,
+      "contrast_margin": 0.9372295767132357,
+      "native_support_margin": 0.005126953125
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 8,
+      "contrast_margin": 1.7814463213217522,
+      "native_support_margin": -0.000244140625
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 9,
+      "contrast_margin": 0.41613786002001163,
+      "native_support_margin": 0.001220703125
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 10,
+      "contrast_margin": 3.273888122514812,
+      "native_support_margin": 0.03662109375
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 11,
+      "contrast_margin": 4.00096531948715,
+      "native_support_margin": 0.04638671875
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 12,
+      "contrast_margin": 3.2218275773683196,
+      "native_support_margin": 0.001220703125
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 13,
+      "contrast_margin": 1.090556281694031,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 14,
+      "contrast_margin": 1.7718869743338175,
+      "native_support_margin": 0.0126953125
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 15,
+      "contrast_margin": 1.7714336444496723,
+      "native_support_margin": 0.009765625
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 16,
+      "contrast_margin": 2.487646635084875,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 17,
+      "contrast_margin": 1.6753620976186099,
+      "native_support_margin": 0.0107421875
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 19,
+      "contrast_margin": 1.4038941847543462,
+      "native_support_margin": -0.0009765625
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 23,
+      "contrast_margin": 3.6798640221540424,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 27,
+      "contrast_margin": 3.7027144461661585,
+      "native_support_margin": 0.001220703125
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 28,
+      "contrast_margin": 0.37719603082912556,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 30,
+      "contrast_margin": 2.147666070773976,
+      "native_support_margin": 0.200439453125
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 32,
+      "contrast_margin": 1.2504661041265486,
+      "native_support_margin": 0.1123046875
+    },
+    {
+      "eye": "IDRiD_15",
+      "j": 36,
+      "contrast_margin": 1.519032337015794,
+      "native_support_margin": 0.115234375
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 1,
+      "contrast_margin": 4.0453251748971795,
+      "native_support_margin": 0.031494140625
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 2,
+      "contrast_margin": 5.181671868895773,
+      "native_support_margin": 0.046875
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 5,
+      "contrast_margin": 8.286727569204668,
+      "native_support_margin": 0.005859375
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 8,
+      "contrast_margin": 6.754477284418922,
+      "native_support_margin": 0.007568359375
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 10,
+      "contrast_margin": 4.488445713906536,
+      "native_support_margin": 0.13330078125
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 13,
+      "contrast_margin": 2.8786073058231665,
+      "native_support_margin": 0.001708984375
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 14,
+      "contrast_margin": -0.531948129494193,
+      "native_support_margin": -0.001953125
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 15,
+      "contrast_margin": 6.354200399572509,
+      "native_support_margin": 0.037841796875
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 16,
+      "contrast_margin": 7.920357354511811,
+      "native_support_margin": -0.004150390625
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 17,
+      "contrast_margin": 2.909908668749228,
+      "native_support_margin": 0.001953125
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 21,
+      "contrast_margin": 1.8075695908805507,
+      "native_support_margin": 0.01806640625
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 22,
+      "contrast_margin": 1.6339620637830166,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 25,
+      "contrast_margin": 3.2537924979989405,
+      "native_support_margin": 0.0595703125
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 26,
+      "contrast_margin": 6.071955902730405,
+      "native_support_margin": 0.007568359375
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 29,
+      "contrast_margin": 2.7277832477233233,
+      "native_support_margin": 0.00048828125
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 32,
+      "contrast_margin": 8.304494978947087,
+      "native_support_margin": 0.001220703125
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 34,
+      "contrast_margin": 2.4296704261565267,
+      "native_support_margin": 0.001708984375
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 35,
+      "contrast_margin": 7.362400599214713,
+      "native_support_margin": 0.0048828125
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 36,
+      "contrast_margin": 2.6346226056134476,
+      "native_support_margin": 0.00830078125
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 40,
+      "contrast_margin": 4.969670396902032,
+      "native_support_margin": 0.283447265625
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 42,
+      "contrast_margin": 2.5371496282966,
+      "native_support_margin": -0.0361328125
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 43,
+      "contrast_margin": 2.015161234374343,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 45,
+      "contrast_margin": 2.2902660609455054,
+      "native_support_margin": -0.003662109375
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 49,
+      "contrast_margin": 4.000422981439268,
+      "native_support_margin": 0.002197265625
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 50,
+      "contrast_margin": 2.267663647747323,
+      "native_support_margin": 0.010009765625
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 56,
+      "contrast_margin": 3.258628665190713,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 60,
+      "contrast_margin": 2.546031238097317,
+      "native_support_margin": 0.02587890625
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 61,
+      "contrast_margin": 5.86922965854588,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 65,
+      "contrast_margin": 3.8691393860927796,
+      "native_support_margin": 0.0380859375
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 66,
+      "contrast_margin": 6.416338346837978,
+      "native_support_margin": 0.001953125
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 69,
+      "contrast_margin": 2.6167186776405984,
+      "native_support_margin": 0.001708984375
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 71,
+      "contrast_margin": 3.7666281023730726,
+      "native_support_margin": -0.01220703125
+    },
+    {
+      "eye": "IDRiD_19",
+      "j": 72,
+      "contrast_margin": 4.148188507483624,
+      "native_support_margin": 0.0009765625
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 2,
+      "contrast_margin": 4.5151097203529105,
+      "native_support_margin": 0.00048828125
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 3,
+      "contrast_margin": 6.642303027001049,
+      "native_support_margin": 0.002197265625
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 5,
+      "contrast_margin": 14.095430777786571,
+      "native_support_margin": -0.00048828125
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 6,
+      "contrast_margin": 6.307746748066947,
+      "native_support_margin": 0.0009765625
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 10,
+      "contrast_margin": 9.038520008675377,
+      "native_support_margin": 0.02734375
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 13,
+      "contrast_margin": 3.19126831841389,
+      "native_support_margin": 0.00341796875
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 14,
+      "contrast_margin": 15.328092328249703,
+      "native_support_margin": -0.001708984375
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 18,
+      "contrast_margin": 9.1083177808807,
+      "native_support_margin": 0.052978515625
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 20,
+      "contrast_margin": 1.6836020351509084,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 22,
+      "contrast_margin": 5.028216676544147,
+      "native_support_margin": 0.02197265625
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 23,
+      "contrast_margin": 5.075094745384376,
+      "native_support_margin": 0.419921875
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 28,
+      "contrast_margin": 6.87892062738781,
+      "native_support_margin": 0.007568359375
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 36,
+      "contrast_margin": 4.039896575258954,
+      "native_support_margin": 0.0595703125
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 37,
+      "contrast_margin": 8.150822990499432,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 42,
+      "contrast_margin": 2.743216931389915,
+      "native_support_margin": 0.001220703125
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 44,
+      "contrast_margin": 5.343070638654197,
+      "native_support_margin": 0.046875
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 46,
+      "contrast_margin": 1.6673315356208818,
+      "native_support_margin": -0.00927734375
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 48,
+      "contrast_margin": 7.3795809730346065,
+      "native_support_margin": -0.002197265625
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 50,
+      "contrast_margin": 7.843177736303748,
+      "native_support_margin": 0.015869140625
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 51,
+      "contrast_margin": 5.995493479018581,
+      "native_support_margin": 0.11865234375
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 54,
+      "contrast_margin": 5.961232097941103,
+      "native_support_margin": -0.00244140625
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 59,
+      "contrast_margin": 2.4364238509075093,
+      "native_support_margin": 0.019775390625
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 60,
+      "contrast_margin": 3.330166763351233,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_22",
+      "j": 64,
+      "contrast_margin": 5.220874052080827,
+      "native_support_margin": 0.005859375
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 0,
+      "contrast_margin": 3.9178978992917024,
+      "native_support_margin": 0.023193359375
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 1,
+      "contrast_margin": 4.742176645885191,
+      "native_support_margin": 0.022216796875
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 2,
+      "contrast_margin": 3.181338026221855,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 3,
+      "contrast_margin": 4.002260876559422,
+      "native_support_margin": 0.1826171875
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 7,
+      "contrast_margin": 3.484129506702729,
+      "native_support_margin": 0.198486328125
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 8,
+      "contrast_margin": 1.5223205121808725,
+      "native_support_margin": 0.42431640625
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 9,
+      "contrast_margin": 2.1079994913648186,
+      "native_support_margin": 0.044189453125
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 14,
+      "contrast_margin": 0.9072200864949664,
+      "native_support_margin": -0.02001953125
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 15,
+      "contrast_margin": 2.689476612917467,
+      "native_support_margin": 0.002685546875
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 16,
+      "contrast_margin": 4.444190131930114,
+      "native_support_margin": 0.482666015625
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 21,
+      "contrast_margin": 8.247509241075296,
+      "native_support_margin": 0.316650390625
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 30,
+      "contrast_margin": 2.9313522603839566,
+      "native_support_margin": 0.20703125
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 33,
+      "contrast_margin": 5.362435980388639,
+      "native_support_margin": 0.001953125
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 36,
+      "contrast_margin": 3.4062032802213054,
+      "native_support_margin": 0.123291015625
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 37,
+      "contrast_margin": 4.218247626962047,
+      "native_support_margin": 0.074951171875
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 38,
+      "contrast_margin": 4.331231542645082,
+      "native_support_margin": 0.176513671875
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 39,
+      "contrast_margin": 4.047609246632941,
+      "native_support_margin": 0.01513671875
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 40,
+      "contrast_margin": 4.892917578936004,
+      "native_support_margin": 0.001708984375
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 43,
+      "contrast_margin": 0.6559382603029107,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 49,
+      "contrast_margin": 5.201887757435443,
+      "native_support_margin": 0.052001953125
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 52,
+      "contrast_margin": 6.315000192753001,
+      "native_support_margin": 0.010498046875
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 54,
+      "contrast_margin": 5.313578004122926,
+      "native_support_margin": 0.307373046875
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 55,
+      "contrast_margin": 2.557887000783527,
+      "native_support_margin": 0.002197265625
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 59,
+      "contrast_margin": 7.1470776053391205,
+      "native_support_margin": 0.30224609375
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 60,
+      "contrast_margin": 3.3562668448914543,
+      "native_support_margin": 0.023193359375
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 61,
+      "contrast_margin": 4.433228947929511,
+      "native_support_margin": 0.1005859375
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 62,
+      "contrast_margin": 4.022011449660141,
+      "native_support_margin": 0.064453125
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 63,
+      "contrast_margin": 1.8358430120989837,
+      "native_support_margin": -0.00048828125
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 64,
+      "contrast_margin": 5.1973241626131745,
+      "native_support_margin": 0.01171875
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 65,
+      "contrast_margin": 1.8647709090326359,
+      "native_support_margin": 0.013427734375
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 66,
+      "contrast_margin": 5.785775393440936,
+      "native_support_margin": 0.398681640625
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 67,
+      "contrast_margin": 3.001205459082275,
+      "native_support_margin": 0.0400390625
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 68,
+      "contrast_margin": 0.2885504239437573,
+      "native_support_margin": 0.007568359375
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 70,
+      "contrast_margin": 1.718247250476388,
+      "native_support_margin": 0.010986328125
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 74,
+      "contrast_margin": 6.020674208194606,
+      "native_support_margin": 0.29931640625
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 78,
+      "contrast_margin": 2.2276559000789824,
+      "native_support_margin": 0.082275390625
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 79,
+      "contrast_margin": 4.647851639194297,
+      "native_support_margin": 0.3955078125
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 81,
+      "contrast_margin": 0.6841168776095436,
+      "native_support_margin": 0.0068359375
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 82,
+      "contrast_margin": 3.779235363437909,
+      "native_support_margin": 0.14013671875
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 83,
+      "contrast_margin": 1.4417583941608783,
+      "native_support_margin": -0.00439453125
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 84,
+      "contrast_margin": 9.558541268261337,
+      "native_support_margin": 0.00146484375
+    },
+    {
+      "eye": "IDRiD_23",
+      "j": 85,
+      "contrast_margin": 7.1013074599265025,
+      "native_support_margin": 0.0009765625
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 4,
+      "contrast_margin": 0.35567170803615866,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 10,
+      "contrast_margin": 2.4804553802323177,
+      "native_support_margin": 0.058837890625
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 11,
+      "contrast_margin": 2.8239344751062205,
+      "native_support_margin": 0.497314453125
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 13,
+      "contrast_margin": 2.8745369646724335,
+      "native_support_margin": -0.00146484375
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 19,
+      "contrast_margin": 9.67031541734918,
+      "native_support_margin": 0.033447265625
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 24,
+      "contrast_margin": 5.120286003433453,
+      "native_support_margin": 0.026123046875
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 35,
+      "contrast_margin": 10.893260361992976,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 36,
+      "contrast_margin": 4.988753907017205,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 43,
+      "contrast_margin": 7.656431406060822,
+      "native_support_margin": 0.002685546875
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 45,
+      "contrast_margin": 5.221074006117362,
+      "native_support_margin": 0.001708984375
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 50,
+      "contrast_margin": 3.0743365773676317,
+      "native_support_margin": 0.030517578125
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 52,
+      "contrast_margin": 2.9340821287368435,
+      "native_support_margin": 0.00390625
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 58,
+      "contrast_margin": 3.38621020328808,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 62,
+      "contrast_margin": 5.3437378582317905,
+      "native_support_margin": 0.0185546875
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 70,
+      "contrast_margin": 0.8530256055183649,
+      "native_support_margin": -0.03759765625
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 72,
+      "contrast_margin": 4.038858589354273,
+      "native_support_margin": 0.079833984375
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 74,
+      "contrast_margin": 5.8364179885804965,
+      "native_support_margin": 0.113525390625
+    },
+    {
+      "eye": "IDRiD_29",
+      "j": 76,
+      "contrast_margin": 2.2029734860349848,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 0,
+      "contrast_margin": 6.97552431397121,
+      "native_support_margin": -0.000244140625
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 3,
+      "contrast_margin": 5.250820517743406,
+      "native_support_margin": 0.015869140625
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 4,
+      "contrast_margin": 2.2615348528809065,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 6,
+      "contrast_margin": 1.7084190517944151,
+      "native_support_margin": 0.004150390625
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 9,
+      "contrast_margin": 1.3620698525607526,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 10,
+      "contrast_margin": 6.139680145884881,
+      "native_support_margin": -0.07958984375
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 11,
+      "contrast_margin": 1.863041304318589,
+      "native_support_margin": 0.25634765625
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 12,
+      "contrast_margin": 3.6068447087344815,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 13,
+      "contrast_margin": 1.465643629451483,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 14,
+      "contrast_margin": 1.215064210754992,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 22,
+      "contrast_margin": 10.34723606120585,
+      "native_support_margin": 0.08349609375
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 25,
+      "contrast_margin": -0.5948162294349189,
+      "native_support_margin": -0.000244140625
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 27,
+      "contrast_margin": 4.657434947697668,
+      "native_support_margin": -0.0009765625
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 28,
+      "contrast_margin": -1.064136341152384,
+      "native_support_margin": -0.002197265625
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 29,
+      "contrast_margin": -0.24889935999840418,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 30,
+      "contrast_margin": 1.6993270692638092,
+      "native_support_margin": -0.0029296875
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 31,
+      "contrast_margin": 0.5213346773061183,
+      "native_support_margin": 0.00390625
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 32,
+      "contrast_margin": 0.23435442744590063,
+      "native_support_margin": -0.01708984375
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 33,
+      "contrast_margin": 0.722454343817823,
+      "native_support_margin": 0.00048828125
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 37,
+      "contrast_margin": 2.701862989600956,
+      "native_support_margin": 0.00048828125
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 40,
+      "contrast_margin": 2.153893651682056,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_35",
+      "j": 41,
+      "contrast_margin": 2.2441664949262083,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 0,
+      "contrast_margin": 4.477627783706357,
+      "native_support_margin": 0.03173828125
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 8,
+      "contrast_margin": -0.9799022887139266,
+      "native_support_margin": 0.001220703125
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 10,
+      "contrast_margin": 5.890765610893919,
+      "native_support_margin": 0.469970703125
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 22,
+      "contrast_margin": 4.799602149680084,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 27,
+      "contrast_margin": 5.9158537761290795,
+      "native_support_margin": 0.03759765625
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 31,
+      "contrast_margin": 3.8025925686726048,
+      "native_support_margin": 0.432373046875
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 32,
+      "contrast_margin": 4.047541763596477,
+      "native_support_margin": 0.1103515625
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 35,
+      "contrast_margin": 11.814902513998806,
+      "native_support_margin": 0.040283203125
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 37,
+      "contrast_margin": 2.818974380038835,
+      "native_support_margin": 0.283203125
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 39,
+      "contrast_margin": 3.088304673411262,
+      "native_support_margin": 0.0908203125
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 41,
+      "contrast_margin": 3.4680948726077787,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 42,
+      "contrast_margin": 0.4303044141970567,
+      "native_support_margin": -0.001953125
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 43,
+      "contrast_margin": 6.5638194369817064,
+      "native_support_margin": -0.000732421875
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 44,
+      "contrast_margin": 4.165209632261508,
+      "native_support_margin": -0.11474609375
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 46,
+      "contrast_margin": 8.413988408176671,
+      "native_support_margin": 0.004638671875
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 48,
+      "contrast_margin": 6.939749229601521,
+      "native_support_margin": 0.010009765625
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 50,
+      "contrast_margin": 8.171364947637198,
+      "native_support_margin": 0.001220703125
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 51,
+      "contrast_margin": 4.604070281692536,
+      "native_support_margin": 0.459716796875
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 54,
+      "contrast_margin": 2.7413319954691566,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 60,
+      "contrast_margin": 6.574873749032257,
+      "native_support_margin": 0.19140625
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 62,
+      "contrast_margin": 2.0477977264679303,
+      "native_support_margin": 0.019775390625
+    },
+    {
+      "eye": "IDRiD_41",
+      "j": 72,
+      "contrast_margin": 2.6091743255244246,
+      "native_support_margin": 0.230224609375
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 1,
+      "contrast_margin": 1.8078935561753582,
+      "native_support_margin": 0.35693359375
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 2,
+      "contrast_margin": 3.885547884293331,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 7,
+      "contrast_margin": 3.4891548151838627,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 9,
+      "contrast_margin": -1.111843148334458,
+      "native_support_margin": 0.034912109375
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 11,
+      "contrast_margin": 0.9361833243020783,
+      "native_support_margin": -0.007568359375
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 15,
+      "contrast_margin": 2.4368243452463396,
+      "native_support_margin": 0.0654296875
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 19,
+      "contrast_margin": 6.57424218942737,
+      "native_support_margin": 0.19482421875
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 23,
+      "contrast_margin": 2.3548554513507653,
+      "native_support_margin": -0.0048828125
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 25,
+      "contrast_margin": 5.638987906582617,
+      "native_support_margin": 0.007568359375
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 26,
+      "contrast_margin": 1.2903456827376516,
+      "native_support_margin": 0.058837890625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 27,
+      "contrast_margin": 3.6263252443060203,
+      "native_support_margin": 0.00390625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 29,
+      "contrast_margin": 2.7204311669335617,
+      "native_support_margin": 0.0205078125
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 30,
+      "contrast_margin": 1.487517175380411,
+      "native_support_margin": -0.00244140625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 32,
+      "contrast_margin": 6.336118961244864,
+      "native_support_margin": -0.000732421875
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 34,
+      "contrast_margin": 4.395168266710371,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 35,
+      "contrast_margin": 2.775052886204758,
+      "native_support_margin": -0.000244140625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 36,
+      "contrast_margin": -0.22483400538083487,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 37,
+      "contrast_margin": 1.362700096744824,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 38,
+      "contrast_margin": 10.483940314118989,
+      "native_support_margin": -0.002685546875
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 39,
+      "contrast_margin": 2.807497183625671,
+      "native_support_margin": 0.41796875
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 41,
+      "contrast_margin": 6.945032170365696,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 42,
+      "contrast_margin": 1.7604363175171258,
+      "native_support_margin": 0.00048828125
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 43,
+      "contrast_margin": 5.776218753710495,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 44,
+      "contrast_margin": 3.20302651387761,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 45,
+      "contrast_margin": 6.855730579210885,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 46,
+      "contrast_margin": 4.355872544753858,
+      "native_support_margin": 0.001220703125
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 47,
+      "contrast_margin": 6.681078210090252,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 49,
+      "contrast_margin": 5.79644480570402,
+      "native_support_margin": 0.0009765625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 50,
+      "contrast_margin": 4.22515732582907,
+      "native_support_margin": -0.002197265625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 56,
+      "contrast_margin": 3.383360361695402,
+      "native_support_margin": 0.0849609375
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 57,
+      "contrast_margin": 1.3511687308140274,
+      "native_support_margin": 0.0791015625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 58,
+      "contrast_margin": 1.6517984924591467,
+      "native_support_margin": 0.044921875
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 59,
+      "contrast_margin": 1.8694984407623316,
+      "native_support_margin": 0.3359375
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 66,
+      "contrast_margin": 2.7771803205029215,
+      "native_support_margin": 0.0048828125
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 67,
+      "contrast_margin": 5.441056720626143,
+      "native_support_margin": 0.00048828125
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 68,
+      "contrast_margin": 1.4929592848197686,
+      "native_support_margin": 0.01220703125
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 69,
+      "contrast_margin": 6.172435268899218,
+      "native_support_margin": -0.00439453125
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 70,
+      "contrast_margin": 1.444500779170216,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 71,
+      "contrast_margin": 3.135504715243801,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 72,
+      "contrast_margin": 5.825414728866885,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 75,
+      "contrast_margin": 2.391598314591853,
+      "native_support_margin": -0.016357421875
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 76,
+      "contrast_margin": 9.372099957287283,
+      "native_support_margin": 0.1796875
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 77,
+      "contrast_margin": 5.059899899213715,
+      "native_support_margin": -0.00390625
+    },
+    {
+      "eye": "IDRiD_43",
+      "j": 79,
+      "contrast_margin": 1.9961876255883482,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 1,
+      "contrast_margin": 3.206039996108256,
+      "native_support_margin": 0.030029296875
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 4,
+      "contrast_margin": 6.00509744524469,
+      "native_support_margin": 0.0078125
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 5,
+      "contrast_margin": 3.3031068194032294,
+      "native_support_margin": 0.02978515625
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 6,
+      "contrast_margin": 4.131889186745941,
+      "native_support_margin": 0.005126953125
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 7,
+      "contrast_margin": 3.305746654483272,
+      "native_support_margin": 0.126220703125
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 11,
+      "contrast_margin": 2.1502710208010676,
+      "native_support_margin": 0.028076171875
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 16,
+      "contrast_margin": 6.430635487701569,
+      "native_support_margin": 0.05224609375
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 17,
+      "contrast_margin": 5.81735312374407,
+      "native_support_margin": 0.1357421875
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 19,
+      "contrast_margin": 4.031975043347568,
+      "native_support_margin": 0.057861328125
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 25,
+      "contrast_margin": 5.951996925292233,
+      "native_support_margin": 0.33447265625
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 29,
+      "contrast_margin": 1.7016474328013977,
+      "native_support_margin": 0.248046875
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 30,
+      "contrast_margin": 6.743718324745966,
+      "native_support_margin": 0.0361328125
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 34,
+      "contrast_margin": 4.618231043558335,
+      "native_support_margin": 0.455078125
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 35,
+      "contrast_margin": 1.4401767278961266,
+      "native_support_margin": 0.4140625
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 36,
+      "contrast_margin": 8.170116142364687,
+      "native_support_margin": 0.124755859375
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 37,
+      "contrast_margin": 3.4523760332361277,
+      "native_support_margin": -0.003662109375
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 41,
+      "contrast_margin": 4.766552813090495,
+      "native_support_margin": 0.002197265625
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 42,
+      "contrast_margin": 5.193223451396662,
+      "native_support_margin": 0.0029296875
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 44,
+      "contrast_margin": 7.884221062467644,
+      "native_support_margin": 0.01953125
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 45,
+      "contrast_margin": 1.8634748291969707,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 47,
+      "contrast_margin": 5.503831009966142,
+      "native_support_margin": 0.016357421875
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 51,
+      "contrast_margin": 8.859598713086488,
+      "native_support_margin": 0.044189453125
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 53,
+      "contrast_margin": 5.611259329985197,
+      "native_support_margin": 0.000244140625
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 54,
+      "contrast_margin": 5.355184389810262,
+      "native_support_margin": 0.282958984375
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 55,
+      "contrast_margin": 5.486486308790614,
+      "native_support_margin": 0.0126953125
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 56,
+      "contrast_margin": 4.470266484963783,
+      "native_support_margin": 0.075927734375
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 59,
+      "contrast_margin": 3.227416958602472,
+      "native_support_margin": 0.00146484375
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 67,
+      "contrast_margin": 3.281596573077749,
+      "native_support_margin": -0.000244140625
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 73,
+      "contrast_margin": 1.414853019847932,
+      "native_support_margin": -0.003173828125
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 74,
+      "contrast_margin": 1.6838949070507105,
+      "native_support_margin": 0.068603515625
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 76,
+      "contrast_margin": 5.381349253247567,
+      "native_support_margin": 0.004150390625
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 80,
+      "contrast_margin": 3.415899060023502,
+      "native_support_margin": 0.14501953125
+    },
+    {
+      "eye": "IDRiD_44",
+      "j": 81,
+      "contrast_margin": 4.262854805195758,
+      "native_support_margin": 0.018310546875
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 3,
+      "contrast_margin": 6.439138169135564,
+      "native_support_margin": 0.0
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 4,
+      "contrast_margin": 6.4093307288947905,
+      "native_support_margin": 0.127197265625
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 6,
+      "contrast_margin": 3.826371339738415,
+      "native_support_margin": 0.123046875
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 7,
+      "contrast_margin": 2.384964368227145,
+      "native_support_margin": 0.001953125
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 8,
+      "contrast_margin": 10.46611231625895,
+      "native_support_margin": 0.38232421875
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 10,
+      "contrast_margin": 3.1494130752846345,
+      "native_support_margin": 0.052001953125
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 13,
+      "contrast_margin": 1.4210902820850926,
+      "native_support_margin": 0.0712890625
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 15,
+      "contrast_margin": 5.339306958037977,
+      "native_support_margin": 0.007080078125
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 18,
+      "contrast_margin": 5.462241533025605,
+      "native_support_margin": 0.42724609375
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 21,
+      "contrast_margin": 5.985616673548407,
+      "native_support_margin": 0.02978515625
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 32,
+      "contrast_margin": 7.358518332648668,
+      "native_support_margin": 0.0048828125
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 36,
+      "contrast_margin": 6.6232765338746376,
+      "native_support_margin": 0.0341796875
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 39,
+      "contrast_margin": 7.816566753966889,
+      "native_support_margin": 0.259521484375
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 43,
+      "contrast_margin": 7.045899987846909,
+      "native_support_margin": -0.25927734375
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 45,
+      "contrast_margin": 3.014906720382207,
+      "native_support_margin": 0.000732421875
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 48,
+      "contrast_margin": 2.072329329244134,
+      "native_support_margin": 0.0009765625
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 51,
+      "contrast_margin": 3.3516936598172613,
+      "native_support_margin": -0.00244140625
+    },
+    {
+      "eye": "IDRiD_52",
+      "j": 54,
+      "contrast_margin": 2.3840010802250333,
+      "native_support_margin": -0.001220703125
+    }
+  ]
+}

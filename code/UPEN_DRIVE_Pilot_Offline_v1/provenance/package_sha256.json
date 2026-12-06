@@ -1,0 +1,18 @@
+{
+  "README.md": "a30a9e162dc5d2b2c6d3b330e3e7eeee9b7cbf5a0f732d214a7f30a69141d206",
+  "UPEN_Mamba_DRIVE_Baseline_Run_Plan.md": "2ef774dbfce3e4908c6d388f8d1d5c500b2f0f16fe2a7d2eb30af59317938d0d",
+  "drive_training_archive.bin": "7101e19598e2b7aacdbd5e6e7575057b9154a4aaec043e0f4e28902bf4e2e209",
+  "pilot_runner.py": "01640214d8247706f9349221acc3edcb5fa3a877a2c11c980946ceeccf376faf",
+  "prepare_inputs.py": "b6f054d77558e81a07501fe5851be4c32c636ed824736209539116d5c7a27aa6",
+  "provenance/DRIVE_data_verification.json": "1b1cc096ef96ad9b0b7c485a768fbdb666b33553a8e0a4fa4c979ca7f40b5df7",
+  "provenance/DRIVE_inventory.json": "22eac231b51460e0a1a10ef96ec14680ff7a7de825dd23d2a2d1e009bd3473f0",
+  "provenance/DRIVE_split_verified.csv": "17e723b1140bfc4a1cf9d0b7044bafb2aa17acd7fda957eda33a60f7a81f554d",
+  "provenance/frozen_patch_index.csv": "89d90e2afbfe49c814db7039f8815624c9bcd12f8f363b89094a256df5974b2e",
+  "provenance/source.json": "fe1f6ac541353413d0b25267c3643500c295d384cb0103e1d82b30f25650e2ef",
+  "setup/build_baseline_inputs.py": "12f50144f4c0526cf36c76b8efe5f0bcaa3dae3e901a519c397da41751699493",
+  "setup/restore_wheels.py": "e7dff5e2a1bc8b729820371bd8252ab5a6b62602350d1aee23dfc832a31926f7",
+  "upen_compat/LICENSE.md": "73f31c069b1239759b1c7f4c60fec78d253ea5be50ba68e511a7af582ce09d57",
+  "upen_compat/PE_utils.py": "bab02802acaf20b579f1060a7b4b2a0370e3a386cbf28da58d96c5b0c669184b",
+  "upen_compat/UPEN_net_model.py": "5a9ed5e94075375948f40a4cd9a234002c9000d5a52b15e084bee1d8ec4d55dd",
+  "upen_compat/__init__.py": "aa4f64fecf76a59655f0cb3a938fc706e5795d3d92e66536e61d0b5bb213734f"
+}

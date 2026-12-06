@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.whl
+*.tif
+*.gif
+*.rar
+*.bin
+.env
